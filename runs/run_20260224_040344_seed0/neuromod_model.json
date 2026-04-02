@@ -1,0 +1,15 @@
+{
+  "bounds": {
+    "max": 1.0,
+    "min": 0.0
+  },
+  "kinetics": {
+    "tau_phasic_s": 5.0,
+    "tau_tonic_s": 120.0
+  },
+  "notes": "All neuromod variables are unitless proxies. Phasic drive corresponds to projection-based release; tonic corresponds to external baseline inputs. See docs/NEUROMOD_MODEL.md.",
+  "schema_version": "1.0",
+  "tonic_phasic": {
+    "enabled": true
+  }
+}

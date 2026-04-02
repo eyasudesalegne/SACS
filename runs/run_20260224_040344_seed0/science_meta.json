@@ -1,0 +1,231 @@
+{
+  "schema_version": "1.0",
+  "signals": [
+    {
+      "definition": "Sample time for recorded curves.",
+      "limitations": "Recorded at record_weights_every_steps cadence; not every dt.",
+      "name": "t",
+      "scale": "physical (simulated seconds)",
+      "units": "s",
+      "validation_checks": [
+        "monotonic_non_decreasing"
+      ]
+    },
+    {
+      "definition": "Unitless latent-variable proxy of circuit state (non-clinical).",
+      "limitations": "Not validated clinically; depends on heuristic mapping and model priors. See anxiety_index_model.json.",
+      "name": "anxiety_index",
+      "scale": "heuristic (0..1-ish)",
+      "units": "unitless",
+      "validation_checks": [
+        "finite",
+        "within_reasonable_range"
+      ]
+    },
+    {
+      "definition": "Unitless proxy resembling questionnaire trend (non-clinical).",
+      "limitations": "Not a validated questionnaire score.",
+      "name": "questionnaire_proxy",
+      "scale": "heuristic",
+      "units": "unitless",
+      "validation_checks": [
+        "finite"
+      ]
+    },
+    {
+      "definition": "Unitless arousal proxy derived from NE/cort and rates (heuristic).",
+      "limitations": "Not directly comparable to physiology without calibration.",
+      "name": "arousal",
+      "scale": "heuristic",
+      "units": "unitless",
+      "validation_checks": [
+        "finite"
+      ]
+    },
+    {
+      "definition": "Unitless proxy for threat responsiveness (heuristic).",
+      "limitations": "Depends on assumed circuit mapping.",
+      "name": "threat_sensitivity",
+      "scale": "heuristic",
+      "units": "unitless",
+      "validation_checks": [
+        "finite"
+      ]
+    },
+    {
+      "definition": "Unitless proxy for top-down control efficacy (heuristic).",
+      "limitations": "Not an assessment of cognition.",
+      "name": "control_efficacy",
+      "scale": "heuristic",
+      "units": "unitless",
+      "validation_checks": [
+        "finite"
+      ]
+    },
+    {
+      "definition": "Mean firing-rate proxy for amygdala populations.",
+      "limitations": "Rate estimated via EMA and coarse sampling; not validated against recordings.",
+      "name": "amy_rate_hz",
+      "scale": "model-derived",
+      "units": "Hz",
+      "validation_checks": [
+        "finite",
+        "non_negative"
+      ]
+    },
+    {
+      "definition": "Mean firing-rate proxy for PFC populations.",
+      "limitations": "EMA proxy; depends on neuron_scale and bias currents.",
+      "name": "pfc_rate_hz",
+      "scale": "model-derived",
+      "units": "Hz",
+      "validation_checks": [
+        "finite",
+        "non_negative"
+      ]
+    },
+    {
+      "definition": "Mean firing-rate proxy for BNST populations.",
+      "limitations": "EMA proxy; coarse sampling.",
+      "name": "bnst_rate_hz",
+      "scale": "model-derived",
+      "units": "Hz",
+      "validation_checks": [
+        "finite",
+        "non_negative"
+      ]
+    },
+    {
+      "definition": "Stress proxy (unitless) computed from circuit activity + optional external events.",
+      "limitations": "Not a measured hormone concentration; see stress_model.json.",
+      "name": "stress_proxy",
+      "scale": "0..1 (heuristic)",
+      "units": "unitless",
+      "validation_checks": [
+        "finite",
+        "within_reasonable_range"
+      ]
+    },
+    {
+      "definition": "Cortisol state variable (unitless concentration proxy).",
+      "limitations": "Not physiological units; depends on HPA parameterization.",
+      "name": "cort",
+      "scale": "0..1-ish",
+      "units": "unitless",
+      "validation_checks": [
+        "finite",
+        "non_negative"
+      ]
+    },
+    {
+      "definition": "Norepinephrine proxy (tonic component).",
+      "limitations": "Unitless proxy with heuristic kinetics; see docs/NEUROMOD_MODEL.md and neuromod_model.json.",
+      "name": "ne_tonic",
+      "scale": "0..1-ish",
+      "units": "unitless",
+      "validation_checks": [
+        "finite",
+        "within_reasonable_range"
+      ]
+    },
+    {
+      "definition": "Norepinephrine proxy (phasic component).",
+      "limitations": "Unitless proxy with heuristic kinetics; see docs/NEUROMOD_MODEL.md and neuromod_model.json.",
+      "name": "ne_phasic",
+      "scale": "0..1-ish",
+      "units": "unitless",
+      "validation_checks": [
+        "finite",
+        "within_reasonable_range"
+      ]
+    },
+    {
+      "definition": "Serotonin proxy (tonic component).",
+      "limitations": "Unitless proxy; not physiological units.",
+      "name": "ht_tonic",
+      "scale": "0..1-ish",
+      "units": "unitless",
+      "validation_checks": [
+        "finite",
+        "within_reasonable_range"
+      ]
+    },
+    {
+      "definition": "Serotonin proxy (phasic component).",
+      "limitations": "Unitless proxy; not physiological units.",
+      "name": "ht_phasic",
+      "scale": "0..1-ish",
+      "units": "unitless",
+      "validation_checks": [
+        "finite",
+        "within_reasonable_range"
+      ]
+    },
+    {
+      "definition": "Dopamine proxy (tonic component).",
+      "limitations": "Unitless proxy; not physiological units.",
+      "name": "da_tonic",
+      "scale": "0..1-ish",
+      "units": "unitless",
+      "validation_checks": [
+        "finite",
+        "within_reasonable_range"
+      ]
+    },
+    {
+      "definition": "Dopamine proxy (phasic component).",
+      "limitations": "Unitless proxy; not physiological units.",
+      "name": "da_phasic",
+      "scale": "0..1-ish",
+      "units": "unitless",
+      "validation_checks": [
+        "finite",
+        "within_reasonable_range"
+      ]
+    },
+    {
+      "definition": "Norepinephrine state variable (unitless concentration proxy).",
+      "limitations": "Not physiological units.",
+      "name": "ne",
+      "scale": "0..1-ish",
+      "units": "unitless",
+      "validation_checks": [
+        "finite",
+        "non_negative"
+      ]
+    },
+    {
+      "definition": "Serotonin state variable (unitless concentration proxy).",
+      "limitations": "Not physiological units.",
+      "name": "ht",
+      "scale": "0..1-ish",
+      "units": "unitless",
+      "validation_checks": [
+        "finite",
+        "non_negative"
+      ]
+    },
+    {
+      "definition": "Mean synaptic weight across all blocks.",
+      "limitations": "Aggregated across heterogeneous receptor types and routes.",
+      "name": "mean_weight",
+      "scale": "model-derived",
+      "units": "model weight units",
+      "validation_checks": [
+        "finite"
+      ]
+    },
+    {
+      "definition": "Mean absolute deviation from initial weights across blocks.",
+      "limitations": "Depends on plasticity settings and recording cadence.",
+      "name": "mean_abs_delta_weight",
+      "scale": "model-derived",
+      "units": "model weight units",
+      "validation_checks": [
+        "finite",
+        "non_negative"
+      ]
+    }
+  ],
+  "ui_disclaimer": "This tool generates unitless proxies and heuristic indices intended for hypothesis exploration, not clinical inference."
+}

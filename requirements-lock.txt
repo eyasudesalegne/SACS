@@ -1,0 +1,13 @@
+numpy==1.24.0
+tomli>=0  # not installed in lock env
+pyyaml==6.0.3
+requests==2.31.0
+PyQt5>=0  # not installed in lock env
+matplotlib==3.7.5
+vtk>=0  # not installed in lock env
+pyvista>=0  # not installed in lock env
+pyvistaqt>=0  # not installed in lock env
+PyOpenGL>=0  # not installed in lock env
+scikit-image==0.20.0
+nilearn>=0  # not installed in lock env
+openai>=0  # not installed in lock env

@@ -1,0 +1,74 @@
+# Central parameter priors ("magic number policy")
+#
+# These priors are intended to make assumptions explicit and auditable.
+# Values are "model priors" (not claimed to be quantitatively fit).
+#
+# Schema:
+#   key:
+#     mean: <float>
+#     sigma: <float>          # sampling std (0 => deterministic)
+#     min: <float>            # optional hard clip
+#     max: <float>
+#     rationale: <string>
+
+connectome:
+  lambda_dist_mm:
+    mean: 30.0
+    sigma: 0.0
+    min: 5.0
+    max: 100.0
+    rationale: "Distance decay scale (mm) for long-range connection probability."  
+  conduction_velocity_mps:
+    mean: 50.0
+    sigma: 0.0
+    min: 1.0
+    max: 200.0
+    rationale: "Axonal conduction velocity (m/s) for tract-delay derivations."  
+  p_long_range:
+    mean: 0.10
+    sigma: 0.0
+    min: 0.0
+    max: 1.0
+    rationale: "Baseline long-range connection probability before distance scaling."  
+
+populations:
+  excitatory_density:
+    mean: 400
+    sigma: 0
+    min: 1
+    max: 100000
+    rationale: "Default excitatory density for toy scaling (neurons per 1000 mm^3)."  
+  inhibitory_density:
+    mean: 100
+    sigma: 0
+    min: 1
+    max: 100000
+    rationale: "Default inhibitory density for toy scaling (neurons per 1000 mm^3)."  
+  region_volume_mm3:
+    mean: 1000
+    sigma: 0
+    min: 1
+    max: 1.0e7
+    rationale: "Toy region volume used with density and neuron_scale."  
+
+noise:
+  amplitude:
+    mean: 0.03
+    sigma: 0.0
+    min: 0.0
+    max: 1.0
+    rationale: "Legacy injected current noise amplitude (used when bg_mode=current_legacy)."  
+  rate:
+    mean: 0.30
+    sigma: 0.0
+    min: 0.0
+    max: 10.0
+    rationale: "Legacy injected current noise rate (used when bg_mode=current_legacy)."  
+
+viz:
+  spatial_sigma_k:
+    mean: 0.35
+    sigma: 0.0
+    min: 0.01
+    max: 2.0
+    rationale: "Scatter scale factor for synthetic neuron point clouds: sigma = k * radius(volume)."  

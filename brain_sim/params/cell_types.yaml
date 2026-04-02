@@ -1,0 +1,29 @@
+# Population-level cell-class presets for Izhikevich parameters.
+#
+# These are used by S1 "Cell-class presets".
+# The simulator samples per-neuron parameters around the chosen preset
+# (Gaussian noise) and clips to documented bounds.
+
+schema_version: "1.0"
+
+presets:
+  RS:
+    class: E
+    params: {a: 0.02, b: 0.2, c: -65.0, d: 8.0}
+    sigma:  {a: 0.002, b: 0.02, c: 2.0, d: 1.0}
+    bounds: {a: [0.005, 0.04], b: [0.10, 0.40], c: [-75.0, -50.0], d: [0.5, 10.0]}
+    rationale: "Regular-spiking excitatory (Izhikevich canonical motif)."
+
+  FS:
+    class: I
+    params: {a: 0.10, b: 0.2, c: -65.0, d: 2.0}
+    sigma:  {a: 0.010, b: 0.02, c: 2.0, d: 0.5}
+    bounds: {a: [0.02, 0.20], b: [0.10, 0.40], c: [-75.0, -50.0], d: [0.5, 10.0]}
+    rationale: "Fast-spiking inhibitory (Izhikevich canonical motif)."
+
+  LTS:
+    class: I
+    params: {a: 0.02, b: 0.25, c: -65.0, d: 2.0}
+    sigma:  {a: 0.002, b: 0.02, c: 2.0, d: 0.5}
+    bounds: {a: [0.005, 0.10], b: [0.10, 0.40], c: [-75.0, -50.0], d: [0.5, 10.0]}
+    rationale: "Low-threshold spiking inhibitory (optional motif)."

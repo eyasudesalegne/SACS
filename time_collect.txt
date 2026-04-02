@@ -1,0 +1,5 @@
+ERROR: -o/--override-ini expects option=value style (got: '/tmp/x').
+
+real 0.98
+user 0.60
+sys 0.12

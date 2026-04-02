@@ -1,0 +1,28 @@
+{
+  "external_events": [],
+  "hpa": {
+    "enabled": true,
+    "export": "hpa_states.npz",
+    "mapping": {
+      "ACTH": "S_eff",
+      "CRH": "S_rise",
+      "Cort": "Cort"
+    }
+  },
+  "notes": "Stress proxy is unitless and computed from circuit activity + optional events; not a measured hormone concentration.",
+  "proxy": {
+    "bias": 0.0,
+    "clamp": [
+      0.0,
+      1.0
+    ],
+    "midpoint": 0.5,
+    "slope": 4.0,
+    "w_amy": 1.0,
+    "w_bnst": 1.0,
+    "w_event": 1.0,
+    "w_pfc": 1.0
+  },
+  "schema_version": "1.0",
+  "tier": "B"
+}

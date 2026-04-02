@@ -1,0 +1,32 @@
+{
+  "bounds": {
+    "default_w_max": 5.0,
+    "default_w_min": 0.0,
+    "policy": "hard_clip_after_each_update"
+  },
+  "disclaimer": "Fitting/learning adjusts weights within bounds for schematic experiments; not a biological inference.",
+  "gate_definition": {
+    "phasic": {
+      "amp": 0.35,
+      "refractory_ms": 500.0,
+      "tau_ms": 250.0
+    },
+    "phasic_drive": "amyg_rate_hz",
+    "phasic_enabled": true,
+    "phasic_threshold_hz": 12.0,
+    "tonic_source": "neuromod_gate (clipped then normalized)"
+  },
+  "gate_semantics": "stress_gate",
+  "learning_mode": false,
+  "learning_rates": {
+    "dt": 0.007,
+    "inhibitory_lr": 0.0001,
+    "sanity": {
+      "warnings": []
+    },
+    "three_factor_lr": 0.001
+  },
+  "plasticity_enabled": true,
+  "rule_type": "stdp_pair",
+  "schema_version": 1
+}

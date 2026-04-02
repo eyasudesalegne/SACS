@@ -1,0 +1,5 @@
+This tool generates unitless proxies and heuristic indices intended for hypothesis exploration, not clinical inference.
+
+Points indicate simulated neuron positions sampled from region geometry (see spatial_sampling.json).
+Anxiety index is a heuristic, unitless proxy shown in arbitrary units (see anxiety_index_model.json).
+Functional connectivity matrices are correlations (undirected) and do not imply causation. Common input/global signal can inflate correlations; see fc_meta.json / functional_connectivity.json when present.

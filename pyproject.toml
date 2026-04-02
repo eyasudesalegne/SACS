@@ -1,0 +1,93 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "brain-sim"
+version = "0.3.0"
+description = "Computational neuroscience sandbox for GAD-style circuit simulations"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.24",
+  "tomli>=2.0; python_version<'3.11'",
+  "pyyaml>=6.0",
+  "requests>=2.31.0",
+]
+
+[project.scripts]
+brain-sim = "brain_sim.cli:main"
+brainsim-gui = "brain_sim.launchers:gui_main"
+brainsim-replay = "brain_sim.launchers:replay_main"
+brainsim-headless = "brain_sim.headless:main"
+brainsim-replicate = "brain_sim.replicate:main"
+
+[project.optional-dependencies]
+analytics = ["matplotlib>=3.7"]
+gui = ["PyQt5>=5.15"]
+viz = [
+  "vtk>=9.2",
+  "pyvista>=0.43",
+  "pyvistaqt>=0.11",
+  "PyOpenGL>=3.1",
+  # trimesh is used for optional mesh IO and lightweight geometry utilities
+  "trimesh>=4.0",
+]
+
+# Option B (atlas-derived centroids + real MNI mesh build) dependencies.
+# These are intentionally optional because they are heavier and may require
+# downloading atlas/template data on first use.
+atlas = [
+  "nilearn>=0.10",
+  "scikit-image>=0.22",
+]
+
+# Convenience meta-extra for a fully featured local install.
+all = [
+  "matplotlib>=3.7",
+  "PyQt5>=5.15",
+  "vtk>=9.2",
+  "pyvista>=0.43",
+  "pyvistaqt>=0.11",
+  "PyOpenGL>=3.1",
+  "trimesh>=4.0",
+  "nilearn>=0.10",
+  "scikit-image>=0.22",
+  "openai>=1.0.0",
+  "pytest>=7.4",
+  "ruff>=0.5",
+]
+config = []
+llm = ["openai>=1.0.0"]
+dev = ["pytest>=7.4", "ruff>=0.5"]
+
+
+# IMPORTANT: include GUI/AI/science subpackages in sdist/wheels.
+# A frequent failure mode on Windows is that only the top-level package is
+# installed (no brain_sim.gui), which makes `python -m brain_sim.gui3` crash.
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["brain_sim*"]
+
+
+[tool.setuptools.package-data]
+brain_sim = [
+  "configs/*.toml",
+  "params/*.yaml",
+  "example_data/*",
+  "example_data/**",
+  "gui/assets/*",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+exclude = ["brain_sim/gui3.py", "brain_sim/network_viz.py", "scripts/profile_hotspots.py"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
+ignore = ["E501"]

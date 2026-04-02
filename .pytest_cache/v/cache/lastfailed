@@ -1,0 +1,5 @@
+{
+  "tests/test_calibration_fit_respects_bounds_and_improves.py::test_fit_report_contains_disclaimer_and_targets": true,
+  "tests/test_network_3d_view_settings.py::test_3d_view_refresh_does_not_depend_on_ui_widgets": true,
+  "tests/test_network_3d_view_settings.py::test_3d_view_settings_setters_work_headless": true
+}

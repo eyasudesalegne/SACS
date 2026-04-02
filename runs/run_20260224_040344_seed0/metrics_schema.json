@@ -1,0 +1,677 @@
+{
+  "core_signals": [
+    {
+      "completeness": "complete",
+      "definition": "Mean firing rate of the amygdala population.",
+      "expected_ranges": {
+        "schematic": [
+          0.0,
+          200.0
+        ]
+      },
+      "limitations": "Rates depend on neuron_scale and model parameters; schematic.",
+      "name": "amy_rate_hz",
+      "references": [],
+      "units": "Hz",
+      "windowing": "Computed per dt; optionally binned for analytics."
+    },
+    {
+      "completeness": "complete",
+      "definition": "Unitless heuristic proxy of anxiety-like state (arbitrary units).",
+      "expected_ranges": {
+        "typical": [
+          0.0,
+          1.0
+        ]
+      },
+      "limitations": "Schematic proxy; not a clinical measure and not validated against biology.",
+      "name": "anxiety_index",
+      "references": [],
+      "units": "a.u.",
+      "windowing": "Computed per-step; optional smoothing may be applied in plotting."
+    },
+    {
+      "completeness": "partial",
+      "definition": "(Not documented yet) Auto-discovered output signal.",
+      "expected_ranges": null,
+      "limitations": "Undocumented signal; interpret cautiously.",
+      "name": "arousal",
+      "references": [],
+      "units": "",
+      "windowing": "Per-step time series unless otherwise noted."
+    },
+    {
+      "completeness": "partial",
+      "definition": "(Not documented yet) Auto-discovered output signal.",
+      "expected_ranges": null,
+      "limitations": "Undocumented signal; interpret cautiously.",
+      "name": "bnst_rate_hz",
+      "references": [],
+      "units": "",
+      "windowing": "Per-step time series unless otherwise noted."
+    },
+    {
+      "completeness": "partial",
+      "definition": "(Not documented yet) Auto-discovered output signal.",
+      "expected_ranges": null,
+      "limitations": "Undocumented signal; interpret cautiously.",
+      "name": "control_efficacy",
+      "references": [],
+      "units": "",
+      "windowing": "Per-step time series unless otherwise noted."
+    },
+    {
+      "completeness": "partial",
+      "definition": "(Not documented yet) Auto-discovered output signal.",
+      "expected_ranges": null,
+      "limitations": "Undocumented signal; interpret cautiously.",
+      "name": "cort",
+      "references": [],
+      "units": "",
+      "windowing": "Per-step time series unless otherwise noted."
+    },
+    {
+      "completeness": "partial",
+      "definition": "(Not documented yet) Auto-discovered output signal.",
+      "expected_ranges": null,
+      "limitations": "Undocumented signal; interpret cautiously.",
+      "name": "da_phasic",
+      "references": [],
+      "units": "",
+      "windowing": "Per-step time series unless otherwise noted."
+    },
+    {
+      "completeness": "partial",
+      "definition": "(Not documented yet) Auto-discovered output signal.",
+      "expected_ranges": null,
+      "limitations": "Undocumented signal; interpret cautiously.",
+      "name": "da_tonic",
+      "references": [],
+      "units": "",
+      "windowing": "Per-step time series unless otherwise noted."
+    },
+    {
+      "completeness": "partial",
+      "definition": "(Not documented yet) Auto-discovered output signal.",
+      "expected_ranges": null,
+      "limitations": "Undocumented signal; interpret cautiously.",
+      "name": "ht",
+      "references": [],
+      "units": "",
+      "windowing": "Per-step time series unless otherwise noted."
+    },
+    {
+      "completeness": "partial",
+      "definition": "(Not documented yet) Auto-discovered output signal.",
+      "expected_ranges": null,
+      "limitations": "Undocumented signal; interpret cautiously.",
+      "name": "ht_phasic",
+      "references": [],
+      "units": "",
+      "windowing": "Per-step time series unless otherwise noted."
+    },
+    {
+      "completeness": "partial",
+      "definition": "(Not documented yet) Auto-discovered output signal.",
+      "expected_ranges": null,
+      "limitations": "Undocumented signal; interpret cautiously.",
+      "name": "ht_tonic",
+      "references": [],
+      "units": "",
+      "windowing": "Per-step time series unless otherwise noted."
+    },
+    {
+      "completeness": "partial",
+      "definition": "(Not documented yet) Auto-discovered output signal.",
+      "expected_ranges": null,
+      "limitations": "Undocumented signal; interpret cautiously.",
+      "name": "mean_abs_delta_weight",
+      "references": [],
+      "units": "",
+      "windowing": "Per-step time series unless otherwise noted."
+    },
+    {
+      "completeness": "partial",
+      "definition": "(Not documented yet) Auto-discovered output signal.",
+      "expected_ranges": null,
+      "limitations": "Undocumented signal; interpret cautiously.",
+      "name": "mean_weight",
+      "references": [],
+      "units": "",
+      "windowing": "Per-step time series unless otherwise noted."
+    },
+    {
+      "completeness": "partial",
+      "definition": "(Not documented yet) Auto-discovered output signal.",
+      "expected_ranges": null,
+      "limitations": "Undocumented signal; interpret cautiously.",
+      "name": "ne",
+      "references": [],
+      "units": "",
+      "windowing": "Per-step time series unless otherwise noted."
+    },
+    {
+      "completeness": "partial",
+      "definition": "(Not documented yet) Auto-discovered output signal.",
+      "expected_ranges": null,
+      "limitations": "Undocumented signal; interpret cautiously.",
+      "name": "ne_phasic",
+      "references": [],
+      "units": "",
+      "windowing": "Per-step time series unless otherwise noted."
+    },
+    {
+      "completeness": "partial",
+      "definition": "(Not documented yet) Auto-discovered output signal.",
+      "expected_ranges": null,
+      "limitations": "Undocumented signal; interpret cautiously.",
+      "name": "ne_tonic",
+      "references": [],
+      "units": "",
+      "windowing": "Per-step time series unless otherwise noted."
+    },
+    {
+      "completeness": "complete",
+      "definition": "Mean firing rate of the prefrontal cortex population.",
+      "expected_ranges": {
+        "schematic": [
+          0.0,
+          200.0
+        ]
+      },
+      "limitations": "Rates depend on neuron_scale and model parameters; schematic.",
+      "name": "pfc_rate_hz",
+      "references": [],
+      "units": "Hz",
+      "windowing": "Computed per dt; optionally binned for analytics."
+    },
+    {
+      "completeness": "complete",
+      "definition": "Unitless proxy score intended to resemble a questionnaire-like readout.",
+      "expected_ranges": null,
+      "limitations": "Schematic and not clinically interpretable.",
+      "name": "questionnaire_proxy",
+      "references": [],
+      "units": "a.u.",
+      "windowing": "Computed per-step; often summarized over a window."
+    },
+    {
+      "completeness": "partial",
+      "definition": "(Not documented yet) Auto-discovered output signal.",
+      "expected_ranges": null,
+      "limitations": "Undocumented signal; interpret cautiously.",
+      "name": "spike_count",
+      "references": [],
+      "units": "",
+      "windowing": "Per-step time series unless otherwise noted."
+    },
+    {
+      "completeness": "partial",
+      "definition": "(Not documented yet) Auto-discovered output signal.",
+      "expected_ranges": null,
+      "limitations": "Undocumented signal; interpret cautiously.",
+      "name": "stress_proxy",
+      "references": [],
+      "units": "",
+      "windowing": "Per-step time series unless otherwise noted."
+    },
+    {
+      "completeness": "partial",
+      "definition": "(Not documented yet) Auto-discovered output signal.",
+      "expected_ranges": null,
+      "limitations": "Undocumented signal; interpret cautiously.",
+      "name": "threat_sensitivity",
+      "references": [],
+      "units": "",
+      "windowing": "Per-step time series unless otherwise noted."
+    }
+  ],
+  "created_utc": "2026-02-24T01:04:00+00:00",
+  "disclaimer": "This registry documents schematic simulation outputs and analytics metrics; it is not clinical inference.",
+  "inputs_used": [
+    "metrics.npz",
+    "records.npz"
+  ],
+  "registry_metrics": [
+    {
+      "completeness": "partial",
+      "default_config": {
+        "isi_thresh_s": 0.02,
+        "min_spikes": 3
+      },
+      "definition": "Simple burst proxy: counts burst starts by ISI threshold.",
+      "description": "Simple burst proxy: counts burst starts by ISI threshold.",
+      "expected_ranges": null,
+      "level": "advanced",
+      "limitations": "Schematic metric; interpret qualitatively.",
+      "name": "advanced_burst_detection",
+      "params": {
+        "isi_thresh_s": {
+          "choices": null,
+          "help": "",
+          "key": "isi_thresh_s",
+          "label": "ISI Thresh",
+          "max": null,
+          "min": null,
+          "step": null,
+          "type": "float",
+          "units": "s"
+        },
+        "min_spikes": {
+          "choices": null,
+          "help": "",
+          "key": "min_spikes",
+          "label": "Min Spikes",
+          "max": null,
+          "min": null,
+          "step": null,
+          "type": "int",
+          "units": ""
+        }
+      },
+      "references": [],
+      "selected": true,
+      "units": "",
+      "windowing": "See metric parameters (bin/window) when applicable."
+    },
+    {
+      "completeness": "partial",
+      "default_config": {},
+      "definition": "Correlation between mean synaptic weight and neuromodulator traces (if available).",
+      "description": "Correlation between mean synaptic weight and neuromodulator traces (if available).",
+      "expected_ranges": null,
+      "level": "advanced",
+      "limitations": "Schematic metric; interpret qualitatively.",
+      "name": "advanced_neuromodulator_correlation",
+      "params": {},
+      "references": [],
+      "selected": true,
+      "units": "",
+      "windowing": "See metric parameters (bin/window) when applicable."
+    },
+    {
+      "completeness": "partial",
+      "default_config": {
+        "bin_s": 0.01,
+        "max_lag_s": 0.2,
+        "region_a": "CeA",
+        "region_b": "mPFC"
+      },
+      "definition": "Cross-correlogram between two regions using binned pooled activity.",
+      "description": "Cross-correlogram between two regions using binned pooled activity.",
+      "expected_ranges": null,
+      "level": "advanced",
+      "limitations": "Schematic metric; interpret qualitatively.",
+      "name": "advanced_region_ccg",
+      "params": {
+        "bin_s": {
+          "choices": null,
+          "help": "",
+          "key": "bin_s",
+          "label": "Bin width",
+          "max": null,
+          "min": null,
+          "step": null,
+          "type": "float",
+          "units": "s"
+        },
+        "max_lag_s": {
+          "choices": null,
+          "help": "",
+          "key": "max_lag_s",
+          "label": "Max lag",
+          "max": null,
+          "min": null,
+          "step": null,
+          "type": "float",
+          "units": "s"
+        },
+        "region_a": {
+          "choices": null,
+          "help": "",
+          "key": "region_a",
+          "label": "Region A",
+          "max": null,
+          "min": null,
+          "step": null,
+          "type": "str",
+          "units": ""
+        },
+        "region_b": {
+          "choices": null,
+          "help": "",
+          "key": "region_b",
+          "label": "Region B",
+          "max": null,
+          "min": null,
+          "step": null,
+          "type": "str",
+          "units": ""
+        }
+      },
+      "references": [],
+      "selected": true,
+      "units": "",
+      "windowing": "See metric parameters (bin/window) when applicable."
+    },
+    {
+      "completeness": "partial",
+      "default_config": {
+        "bin_s": 0.05,
+        "max_regions": 32
+      },
+      "definition": "Correlation matrix of region-pooled binned spike counts.",
+      "description": "Correlation matrix of region-pooled binned spike counts.",
+      "expected_ranges": null,
+      "level": "advanced",
+      "limitations": "Schematic metric; interpret qualitatively.",
+      "name": "advanced_region_noise_correlation",
+      "params": {
+        "bin_s": {
+          "choices": null,
+          "help": "",
+          "key": "bin_s",
+          "label": "Bin width",
+          "max": null,
+          "min": null,
+          "step": null,
+          "type": "float",
+          "units": "s"
+        },
+        "max_regions": {
+          "choices": null,
+          "help": "",
+          "key": "max_regions",
+          "label": "Max Regions",
+          "max": null,
+          "min": null,
+          "step": null,
+          "type": "int",
+          "units": ""
+        }
+      },
+      "references": [],
+      "selected": true,
+      "units": "",
+      "windowing": "See metric parameters (bin/window) when applicable."
+    },
+    {
+      "completeness": "partial",
+      "default_config": {
+        "bin_s": 0.05
+      },
+      "definition": "Entropy of binned pooled spike counts per region.",
+      "description": "Entropy of binned pooled spike counts per region.",
+      "expected_ranges": null,
+      "level": "advanced",
+      "limitations": "Schematic metric; interpret qualitatively.",
+      "name": "advanced_spike_entropy",
+      "params": {
+        "bin_s": {
+          "choices": null,
+          "help": "",
+          "key": "bin_s",
+          "label": "Bin width",
+          "max": null,
+          "min": null,
+          "step": null,
+          "type": "float",
+          "units": "s"
+        }
+      },
+      "references": [],
+      "selected": true,
+      "units": "",
+      "windowing": "See metric parameters (bin/window) when applicable."
+    },
+    {
+      "completeness": "partial",
+      "default_config": {},
+      "definition": "Synaptic weight and spike-count time series recorded by the simulation.",
+      "description": "Synaptic weight and spike-count time series recorded by the simulation.",
+      "expected_ranges": null,
+      "level": "advanced",
+      "limitations": "Schematic metric; interpret qualitatively.",
+      "name": "advanced_synaptic_plasticity_trends",
+      "params": {},
+      "references": [],
+      "selected": true,
+      "units": "",
+      "windowing": "See metric parameters (bin/window) when applicable."
+    },
+    {
+      "completeness": "partial",
+      "default_config": {
+        "bin_s": 0.05,
+        "global_signal_removal": false,
+        "max_lag_s": 0.2,
+        "max_regions": 32,
+        "method": "correlation"
+      },
+      "definition": "Functional connectivity with confound checks and optional lagged view.",
+      "description": "Functional connectivity with confound checks and optional lagged view.",
+      "expected_ranges": null,
+      "level": "advanced",
+      "limitations": "Schematic metric; interpret qualitatively.",
+      "name": "functional_connectivity",
+      "params": {
+        "bin_s": {
+          "choices": null,
+          "help": "",
+          "key": "bin_s",
+          "label": "Bin width",
+          "max": null,
+          "min": null,
+          "step": null,
+          "type": "float",
+          "units": "s"
+        },
+        "global_signal_removal": {
+          "choices": null,
+          "help": "",
+          "key": "global_signal_removal",
+          "label": "Remove global signal",
+          "max": null,
+          "min": null,
+          "step": null,
+          "type": "bool",
+          "units": ""
+        },
+        "max_lag_s": {
+          "choices": null,
+          "help": "",
+          "key": "max_lag_s",
+          "label": "Max lag",
+          "max": null,
+          "min": null,
+          "step": null,
+          "type": "float",
+          "units": "s"
+        },
+        "max_regions": {
+          "choices": null,
+          "help": "",
+          "key": "max_regions",
+          "label": "Max Regions",
+          "max": null,
+          "min": null,
+          "step": null,
+          "type": "int",
+          "units": ""
+        },
+        "method": {
+          "choices": null,
+          "help": "",
+          "key": "method",
+          "label": "Method",
+          "max": null,
+          "min": null,
+          "step": null,
+          "type": "str",
+          "units": ""
+        }
+      },
+      "references": [],
+      "selected": true,
+      "units": "",
+      "windowing": "See metric parameters (bin/window) when applicable."
+    },
+    {
+      "completeness": "partial",
+      "default_config": {
+        "bin_s": 0.05
+      },
+      "definition": "Fano factor of binned spike counts (pooled spikes per region).",
+      "description": "Fano factor of binned spike counts (pooled spikes per region).",
+      "expected_ranges": null,
+      "level": "intermediate",
+      "limitations": "Schematic metric; interpret qualitatively.",
+      "name": "intermediate_fano_factor",
+      "params": {
+        "bin_s": {
+          "choices": null,
+          "help": "",
+          "key": "bin_s",
+          "label": "Bin width",
+          "max": null,
+          "min": null,
+          "step": null,
+          "type": "float",
+          "units": "s"
+        }
+      },
+      "references": [],
+      "selected": true,
+      "units": "",
+      "windowing": "See metric parameters (bin/window) when applicable."
+    },
+    {
+      "completeness": "partial",
+      "default_config": {},
+      "definition": "ISI coefficient of variation (pooled spikes per region).",
+      "description": "ISI coefficient of variation (pooled spikes per region).",
+      "expected_ranges": null,
+      "level": "intermediate",
+      "limitations": "Schematic metric; interpret qualitatively.",
+      "name": "intermediate_isi_cv",
+      "params": {},
+      "references": [],
+      "selected": true,
+      "units": "",
+      "windowing": "See metric parameters (bin/window) when applicable."
+    },
+    {
+      "completeness": "partial",
+      "default_config": {},
+      "definition": "Mean firing rate per region (Hz per neuron).",
+      "description": "Mean firing rate per region (Hz per neuron).",
+      "expected_ranges": null,
+      "level": "simple",
+      "limitations": "Schematic metric; interpret qualitatively.",
+      "name": "simple_firing_rates",
+      "params": {},
+      "references": [],
+      "selected": true,
+      "units": "",
+      "windowing": "See metric parameters (bin/window) when applicable."
+    },
+    {
+      "completeness": "partial",
+      "default_config": {
+        "bins": 25,
+        "max_neurons_per_region": 2000
+      },
+      "definition": "Per-region distribution summary of per-neuron firing rates.",
+      "description": "Per-region distribution summary of per-neuron firing rates.",
+      "expected_ranges": null,
+      "level": "simple",
+      "limitations": "Schematic metric; interpret qualitatively.",
+      "name": "simple_rate_distribution",
+      "params": {
+        "bins": {
+          "choices": null,
+          "help": "",
+          "key": "bins",
+          "label": "Bins",
+          "max": null,
+          "min": null,
+          "step": null,
+          "type": "int",
+          "units": ""
+        },
+        "max_neurons_per_region": {
+          "choices": null,
+          "help": "",
+          "key": "max_neurons_per_region",
+          "label": "Max Neurons Per Region",
+          "max": null,
+          "min": null,
+          "step": null,
+          "type": "int",
+          "units": ""
+        }
+      },
+      "references": [],
+      "selected": true,
+      "units": "",
+      "windowing": "See metric parameters (bin/window) when applicable."
+    },
+    {
+      "completeness": "partial",
+      "default_config": {},
+      "definition": "Total spike count per region.",
+      "description": "Total spike count per region.",
+      "expected_ranges": null,
+      "level": "simple",
+      "limitations": "Schematic metric; interpret qualitatively.",
+      "name": "simple_spike_counts",
+      "params": {},
+      "references": [],
+      "selected": true,
+      "units": "",
+      "windowing": "See metric parameters (bin/window) when applicable."
+    },
+    {
+      "completeness": "partial",
+      "default_config": {
+        "baseline_key": "anxiety_index",
+        "post_key": "anxiety_index"
+      },
+      "definition": "Treatment-aware deltas for key recorded indices (if treatment timing is available).",
+      "description": "Treatment-aware deltas for key recorded indices (if treatment timing is available).",
+      "expected_ranges": null,
+      "level": "advanced",
+      "limitations": "Schematic metric; interpret qualitatively.",
+      "name": "treatment_effects_basic",
+      "params": {
+        "baseline_key": {
+          "choices": null,
+          "help": "",
+          "key": "baseline_key",
+          "label": "Baseline Key",
+          "max": null,
+          "min": null,
+          "step": null,
+          "type": "str",
+          "units": ""
+        },
+        "post_key": {
+          "choices": null,
+          "help": "",
+          "key": "post_key",
+          "label": "Post Key",
+          "max": null,
+          "min": null,
+          "step": null,
+          "type": "str",
+          "units": ""
+        }
+      },
+      "references": [],
+      "selected": true,
+      "units": "",
+      "windowing": "See metric parameters (bin/window) when applicable."
+    }
+  ],
+  "schema_version": "1.0"
+}

@@ -1,0 +1,51 @@
+{
+  "created_utc": "2026-02-20T00:00:00Z",
+  "edges": [
+    {
+      "citations": [
+        "schematic"
+      ],
+      "confidence": 0.4,
+      "p_conn": 0.15,
+      "post_region": "BNST",
+      "pre_cell_type": "I",
+      "pre_region": "CeA",
+      "rationale": "CeA inhibitory output to extended amygdala targets (schematic).",
+      "synapse_type": "GABA_A",
+      "tract_length_mm": 25.0,
+      "w_mean": 0.8,
+      "w_std": 0.08000000000000002
+    },
+    {
+      "citations": [
+        "schematic"
+      ],
+      "confidence": 0.4,
+      "p_conn": 0.15,
+      "post_region": "CeA",
+      "pre_cell_type": "I",
+      "pre_region": "mPFC",
+      "rationale": "Top-down mPFC inhibition of amygdala output (schematic).",
+      "synapse_type": "GABA_A",
+      "tract_length_mm": 25.0,
+      "w_mean": 0.6,
+      "w_std": 0.06
+    },
+    {
+      "citations": [
+        "schematic"
+      ],
+      "confidence": 0.3,
+      "p_conn": 0.15,
+      "post_region": "CeA",
+      "pre_cell_type": "E",
+      "pre_region": "BNST",
+      "rationale": "BNST excitatory influence on CeA gating (schematic).",
+      "synapse_type": "AMPA_NMDA",
+      "tract_length_mm": 25.0,
+      "w_mean": 0.4,
+      "w_std": 0.04000000000000001
+    }
+  ],
+  "schema_version": 1
+}

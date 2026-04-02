@@ -1,0 +1,34 @@
+{
+  "label": "Anxiety index (heuristic; arbitrary units)",
+  "mapping_choice": "logistic",
+  "notes": "Not clinical; see science_meta.json for limitations.",
+  "params": {
+    "logistic": {
+      "bias": 0.0,
+      "clamp": {
+        "max": 1.0,
+        "min": 0.0
+      },
+      "midpoint": 0.0,
+      "slope": 3.0
+    },
+    "mapping": "logistic",
+    "normalization": {
+      "amy_rate_band_hz": 15.0,
+      "bnst_rate_band_hz": 10.0,
+      "neuromod_base": 0.2,
+      "neuromod_span": 0.3,
+      "pfc_rate_band_hz": 15.0
+    },
+    "notes": "Heuristic, unitless index. Not clinically validated.",
+    "weights": {
+      "amy": 1.0,
+      "bnst": 0.8,
+      "cort": 0.5,
+      "ht": 0.4,
+      "ne": 0.4,
+      "pfc": 1.8
+    }
+  },
+  "schema_version": "1.0"
+}

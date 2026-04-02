@@ -1,0 +1,10 @@
+{
+  "arrays_in": "anxiety_index_components.npz (ci_lower/ci_upper)",
+  "ci_method": "mapping_weight_perturbation_sweep",
+  "notes": "CI reflects uncertainty of heuristic mapping only (no simulation reruns).",
+  "schema_version": "1.0",
+  "seed_sweep_summary": {
+    "n": 12,
+    "seed": 0
+  }
+}

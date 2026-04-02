@@ -1,0 +1,14 @@
+# Tiny example config for out-of-box runs
+schema_version = 1
+created_utc = "2026-02-20T00:00:00Z"
+
+duration = 5.0
+dt = 0.001
+seed = 0
+neuron_scale = 0.08
+
+connectome_mode = "yaml"
+connectome_path = "example_data/connectome_tiny.json"  # resolved via get_data_path in example runner
+
+plasticity_enabled = true
+bg_mode = "conductance_ou"

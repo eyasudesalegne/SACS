@@ -1,0 +1,7 @@
+{
+  "dose_proxy_unitless": 0.0,
+  "notes": "Dose/frequency/intensity are unitless proxies; PK/PD are schematic; not clinically validated.",
+  "schema_version": 1,
+  "treatment_active": false,
+  "treatment_name": ""
+}

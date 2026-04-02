@@ -1,0 +1,10 @@
+{
+  "A": {
+    "global_offset": 0,
+    "neuron_count": 2
+  },
+  "B": {
+    "global_offset": 2,
+    "neuron_count": 1
+  }
+}

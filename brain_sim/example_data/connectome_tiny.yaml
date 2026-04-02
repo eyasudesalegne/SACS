@@ -1,0 +1,26 @@
+schema_version: 1
+created_utc: "2026-02-20T00:00:00Z"
+edges:
+  - pre: CeA
+    post: BNST
+    sign: -1
+    weight: 0.8
+    rationale: "CeA inhibitory output to extended amygdala targets (schematic)."
+    citations: ["schematic"]
+    confidence: 0.4
+
+  - pre: mPFC
+    post: CeA
+    sign: -1
+    weight: 0.6
+    rationale: "Top-down mPFC inhibition of amygdala output (schematic)."
+    citations: ["schematic"]
+    confidence: 0.4
+
+  - pre: BNST
+    post: CeA
+    sign: +1
+    weight: 0.4
+    rationale: "BNST excitatory influence on CeA gating (schematic)."
+    citations: ["schematic"]
+    confidence: 0.3

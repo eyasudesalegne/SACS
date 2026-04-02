@@ -1,0 +1,482 @@
+schema_version: 1
+notes:
+  - "Connectome is schematic; provenance and confidence recorded per edge."
+  - "Weights are model-unit magnitudes; synapse type is derived from presynaptic cell type (E=AMPA/NMDA, I=GABA_A)."
+edges:
+  # Amygdala core
+  - pre: LA_E
+    post: BLA_E
+    sign: "+"
+    weight: 0.8
+    plasticity: 1.0
+    delay_jitter_ms: 5
+    group: amygdala_core
+    confidence: 0.7
+    citations: [Gold2014, Kredlow2022]
+    rationale: "Amygdala subnuclei coupling (toy LA→BLA)."
+  - pre: LA_E
+    post: CeA_I
+    sign: "+"
+    weight: 0.7
+    plasticity: 1.0
+    delay_jitter_ms: 5
+    group: amygdala_core
+    confidence: 0.7
+    citations: [Gold2014, Kredlow2022]
+    rationale: "Excitatory drive from LA toward inhibitory amygdala output gate (toy)."
+  - pre: BLA_E
+    post: CeA_I
+    sign: "+"
+    weight: 0.9
+    plasticity: 1.1
+    delay_jitter_ms: 4
+    group: amygdala_core
+    confidence: 0.7
+    citations: [Gold2014, Kredlow2022]
+    rationale: "BLA excitatory influence on CeA inhibitory gate (toy)."
+
+  # PFC/ACC regulation
+  - pre: LA_E
+    post: vmPFC_E
+    sign: "+"
+    weight: 0.4
+    plasticity: 0.9
+    delay_jitter_ms: 3
+    group: pfc_acc_regulation
+    confidence: 0.6
+    citations: [Gold2014, Kredlow2022]
+    rationale: "Feedback/association pathway used to couple threat signals into vmPFC appraisal (schematic)."
+  - pre: BLA_E
+    post: mPFC_E
+    sign: "+"
+    weight: 0.6
+    plasticity: 1.0
+    delay_jitter_ms: 4
+    group: pfc_acc_regulation
+    confidence: 0.6
+    citations: [Gold2014, Kredlow2022]
+    rationale: "Amygdala–mPFC coupling in threat appraisal/control (schematic)."
+  - pre: BLA_E
+    post: dACC_E
+    sign: "+"
+    weight: 0.5
+    plasticity: 0.95
+    delay_jitter_ms: 3
+    group: pfc_acc_regulation
+    confidence: 0.6
+    citations: [Gold2014, Kredlow2022]
+    rationale: "Amygdala–dACC coupling used for conflict/monitoring proxy (schematic)."
+  - pre: vmPFC_E
+    post: LA_E
+    sign: "+"
+    weight: 0.5
+    plasticity: 1.0
+    delay_jitter_ms: 4
+    group: pfc_acc_regulation
+    confidence: 0.6
+    citations: [Gold2014, Kredlow2022]
+    rationale: "Top-down modulation pathway proxy (vmPFC→LA)."
+  - pre: vmPFC_E
+    post: BLA_E
+    sign: "+"
+    weight: 0.6
+    plasticity: 1.0
+    delay_jitter_ms: 4
+    group: pfc_acc_regulation
+    confidence: 0.6
+    citations: [Gold2014, Kredlow2022]
+    rationale: "Top-down modulation pathway proxy (vmPFC→BLA)."
+  - pre: vmPFC_E
+    post: CeA_I
+    sign: "+"
+    weight: 0.7
+    plasticity: 1.05
+    delay_jitter_ms: 5
+    group: pfc_acc_regulation
+    confidence: 0.6
+    citations: [Gold2014, Kredlow2022]
+    rationale: "vmPFC influence on amygdala output gating (schematic)."
+  - pre: vmPFC_E
+    post: aBNST_E
+    sign: "+"
+    weight: 0.5
+    plasticity: 0.9
+    delay_jitter_ms: 3
+    group: bnst_sustained
+    confidence: 0.6
+    citations: [Xie2024_BNST]
+    rationale: "vmPFC↔BNST coupling proxy for sustained threat anticipation."  
+  - pre: vmPFC_E
+    post: vmPFC_I
+    sign: "+"
+    weight: 0.3
+    plasticity: 1.0
+    delay_jitter_ms: 3
+    group: pfc_acc_regulation
+    confidence: 0.55
+    citations: [Gold2014]
+    rationale: "Local inhibitory recruitment within vmPFC (schematic)."
+  - pre: vmPFC_I
+    post: vmPFC_E
+    sign: "-"
+    weight: 0.4
+    plasticity: 1.0
+    delay_jitter_ms: 3
+    group: pfc_acc_regulation
+    confidence: 0.55
+    citations: [Gold2014]
+    rationale: "Local inhibition within vmPFC (schematic)."
+  - pre: vmPFC_I
+    post: vmPFC_I
+    sign: "-"
+    weight: 0.2
+    plasticity: 1.0
+    delay_jitter_ms: 3
+    group: pfc_acc_regulation
+    confidence: 0.5
+    citations: [Gold2014]
+    rationale: "Local inhibitory loop (schematic)."
+
+  - pre: mPFC_E
+    post: BLA_E
+    sign: "+"
+    weight: 0.5
+    plasticity: 1.0
+    delay_jitter_ms: 4
+    group: pfc_acc_regulation
+    confidence: 0.6
+    citations: [Gold2014, Kredlow2022]
+    rationale: "mPFC feedback to amygdala (schematic)."
+  - pre: mPFC_E
+    post: CeA_I
+    sign: "+"
+    weight: 0.6
+    plasticity: 1.0
+    delay_jitter_ms: 4
+    group: pfc_acc_regulation
+    confidence: 0.6
+    citations: [Gold2014, Kredlow2022]
+    rationale: "mPFC influence on amygdala output gate (schematic)."
+  - pre: mPFC_E
+    post: dACC_E
+    sign: "+"
+    weight: 0.4
+    plasticity: 1.0
+    delay_jitter_ms: 3
+    group: pfc_acc_regulation
+    confidence: 0.55
+    citations: [Gold2014]
+    rationale: "mPFC–dACC coupling for appraisal/control (schematic)."
+  - pre: mPFC_I
+    post: mPFC_E
+    sign: "-"
+    weight: 0.4
+    plasticity: 1.0
+    delay_jitter_ms: 3
+    group: pfc_acc_regulation
+    confidence: 0.55
+    citations: [Gold2014]
+    rationale: "Local inhibition within mPFC (schematic)."
+  - pre: mPFC_I
+    post: mPFC_I
+    sign: "-"
+    weight: 0.2
+    plasticity: 1.0
+    delay_jitter_ms: 3
+    group: pfc_acc_regulation
+    confidence: 0.5
+    citations: [Gold2014]
+    rationale: "Local inhibitory loop (schematic)."
+
+  - pre: CeA_I
+    post: vmPFC_I
+    sign: "-"
+    weight: 0.3
+    plasticity: 1.0
+    delay_jitter_ms: 3
+    group: amygdala_core
+    confidence: 0.55
+    citations: [Kredlow2022]
+    rationale: "Toy inhibitory feedback from amygdala output gate into vmPFC interneuron pool."  
+  - pre: CeA_I
+    post: mPFC_I
+    sign: "-"
+    weight: 0.2
+    plasticity: 1.0
+    delay_jitter_ms: 3
+    group: amygdala_core
+    confidence: 0.55
+    citations: [Kredlow2022]
+    rationale: "Toy inhibitory feedback from amygdala output gate into mPFC interneuron pool."  
+
+  - pre: dACC_E
+    post: rACC_E
+    sign: "+"
+    weight: 0.6
+    plasticity: 1.0
+    delay_jitter_ms: 3
+    group: pfc_acc_regulation
+    confidence: 0.55
+    citations: [Gold2014]
+    rationale: "ACC subdivision coupling (schematic)."
+  - pre: dACC_E
+    post: mPFC_E
+    sign: "+"
+    weight: 0.4
+    plasticity: 1.0
+    delay_jitter_ms: 4
+    group: pfc_acc_regulation
+    confidence: 0.55
+    citations: [Gold2014]
+    rationale: "ACC→mPFC coupling (schematic)."
+  - pre: dACC_E
+    post: vmPFC_E
+    sign: "+"
+    weight: 0.5
+    plasticity: 0.95
+    delay_jitter_ms: 3
+    group: pfc_acc_regulation
+    confidence: 0.55
+    citations: [Gold2014]
+    rationale: "ACC→vmPFC coupling (schematic)."
+  - pre: dACC_I
+    post: dACC_E
+    sign: "-"
+    weight: 0.4
+    plasticity: 1.0
+    delay_jitter_ms: 3
+    group: pfc_acc_regulation
+    confidence: 0.5
+    citations: [Gold2014]
+    rationale: "Local inhibition in dACC (schematic)."
+
+  - pre: rACC_E
+    post: DLPFC_E
+    sign: "+"
+    weight: 0.5
+    plasticity: 1.0
+    delay_jitter_ms: 3
+    group: pfc_acc_regulation
+    confidence: 0.55
+    citations: [Gold2014]
+    rationale: "rACC→DLPFC coupling (schematic)."
+
+  - pre: DLPFC_E
+    post: mPFC_E
+    sign: "+"
+    weight: 0.6
+    plasticity: 1.0
+    delay_jitter_ms: 4
+    group: pfc_acc_regulation
+    confidence: 0.55
+    citations: [Gold2014]
+    rationale: "DLPFC→mPFC coupling (schematic)."
+  - pre: DLPFC_E
+    post: OFC_E
+    sign: "+"
+    weight: 0.7
+    plasticity: 1.0
+    delay_jitter_ms: 4
+    group: pfc_acc_regulation
+    confidence: 0.55
+    citations: [Gold2014]
+    rationale: "DLPFC→OFC coupling (schematic)."
+  - pre: DLPFC_E
+    post: dACC_E
+    sign: "+"
+    weight: 0.6
+    plasticity: 0.95
+    delay_jitter_ms: 3
+    group: pfc_acc_regulation
+    confidence: 0.55
+    citations: [Gold2014]
+    rationale: "DLPFC→dACC coupling (schematic)."
+
+  - pre: OFC_E
+    post: vmPFC_E
+    sign: "+"
+    weight: 0.7
+    plasticity: 1.0
+    delay_jitter_ms: 3
+    group: pfc_acc_regulation
+    confidence: 0.55
+    citations: [Gold2014]
+    rationale: "OFC→vmPFC coupling (schematic)."
+  - pre: OFC_E
+    post: BLA_E
+    sign: "+"
+    weight: 0.4
+    plasticity: 1.0
+    delay_jitter_ms: 4
+    group: pfc_acc_regulation
+    confidence: 0.55
+    citations: [Gold2014]
+    rationale: "OFC→amygdala coupling (schematic)."
+
+  # Hippocampus contextual modulation
+  - pre: DG_E
+    post: CA3_E
+    sign: "+"
+    weight: 0.9
+    plasticity: 1.1
+    delay_jitter_ms: 3
+    group: hippocampus_context
+    confidence: 0.6
+    citations: [Kredlow2022]
+    rationale: "Minimal trisynaptic loop (DG→CA3)."
+  - pre: CA3_E
+    post: CA1_E
+    sign: "+"
+    weight: 0.8
+    plasticity: 1.0
+    delay_jitter_ms: 3
+    group: hippocampus_context
+    confidence: 0.6
+    citations: [Kredlow2022]
+    rationale: "Minimal trisynaptic loop (CA3→CA1)."
+  - pre: CA1_E
+    post: Subiculum_E
+    sign: "+"
+    weight: 0.9
+    plasticity: 1.0
+    delay_jitter_ms: 3
+    group: hippocampus_context
+    confidence: 0.6
+    citations: [Kredlow2022]
+    rationale: "Minimal trisynaptic loop (CA1→Subiculum)."
+  - pre: CA1_E
+    post: mPFC_E
+    sign: "+"
+    weight: 0.4
+    plasticity: 1.0
+    delay_jitter_ms: 4
+    group: hippocampus_context
+    confidence: 0.55
+    citations: [Kredlow2022]
+    rationale: "Contextual modulation pathway (CA1→mPFC, schematic)."
+  - pre: Subiculum_E
+    post: vmPFC_E
+    sign: "+"
+    weight: 0.5
+    plasticity: 0.9
+    delay_jitter_ms: 3
+    group: hippocampus_context
+    confidence: 0.55
+    citations: [Kredlow2022]
+    rationale: "Contextual modulation pathway (Subiculum→vmPFC, schematic)."
+  - pre: Subiculum_E
+    post: BLA_E
+    sign: "+"
+    weight: 0.3
+    plasticity: 1.0
+    delay_jitter_ms: 4
+    group: hippocampus_context
+    confidence: 0.55
+    citations: [Kredlow2022]
+    rationale: "Contextual modulation pathway (Subiculum→BLA, schematic)."
+
+  # BNST sustained anxiety
+  - pre: aBNST_E
+    post: CeA_I
+    sign: "+"
+    weight: 0.4
+    plasticity: 1.0
+    delay_jitter_ms: 3
+    group: bnst_sustained
+    confidence: 0.6
+    citations: [Xie2024_BNST]
+    rationale: "BNST influence on amygdala gating (schematic)."
+  - pre: aBNST_E
+    post: vmPFC_E
+    sign: "+"
+    weight: 0.5
+    plasticity: 0.95
+    delay_jitter_ms: 3
+    group: bnst_sustained
+    confidence: 0.6
+    citations: [Xie2024_BNST]
+    rationale: "BNST↔vmPFC coupling proxy for sustained threat anticipation."  
+  - pre: pBNST_E
+    post: CeA_I
+    sign: "+"
+    weight: 0.3
+    plasticity: 1.0
+    delay_jitter_ms: 3
+    group: bnst_sustained
+    confidence: 0.55
+    citations: [Xie2024_BNST]
+    rationale: "Posterior BNST influence on amygdala gating (schematic)."
+
+  # Insula
+  - pre: AI_E
+    post: PI_E
+    sign: "+"
+    weight: 0.6
+    plasticity: 1.0
+    delay_jitter_ms: 3
+    group: insula_interoception
+    confidence: 0.55
+    citations: [Gold2014]
+    rationale: "Interoceptive pathway proxy (AI→PI)."
+  - pre: AI_E
+    post: vmPFC_E
+    sign: "+"
+    weight: 0.4
+    plasticity: 1.0
+    delay_jitter_ms: 4
+    group: insula_interoception
+    confidence: 0.55
+    citations: [Gold2014]
+    rationale: "Interoceptive influence on vmPFC appraisal (schematic)."
+  - pre: PI_E
+    post: vmPFC_E
+    sign: "+"
+    weight: 0.3
+    plasticity: 1.0
+    delay_jitter_ms: 3
+    group: insula_interoception
+    confidence: 0.55
+    citations: [Gold2014]
+    rationale: "Posterior insula→vmPFC coupling (schematic)."
+
+  # PAG output
+  - pre: dPAG_E
+    post: vlPAG_E
+    sign: "+"
+    weight: 0.7
+    plasticity: 1.0
+    delay_jitter_ms: 3
+    group: pag_output
+    confidence: 0.55
+    citations: [Kredlow2022]
+    rationale: "PAG branching (schematic)."
+  - pre: dPAG_E
+    post: lPAG_E
+    sign: "+"
+    weight: 0.6
+    plasticity: 1.0
+    delay_jitter_ms: 3
+    group: pag_output
+    confidence: 0.55
+    citations: [Kredlow2022]
+    rationale: "PAG branching (schematic)."
+  - pre: vlPAG_E
+    post: CeA_I
+    sign: "+"
+    weight: 0.5
+    plasticity: 1.0
+    delay_jitter_ms: 3
+    group: pag_output
+    confidence: 0.5
+    citations: [Kredlow2022]
+    rationale: "PAG influence on amygdala gating (toy)."
+  - pre: lPAG_E
+    post: CeA_I
+    sign: "+"
+    weight: 0.5
+    plasticity: 1.0
+    delay_jitter_ms: 3
+    group: pag_output
+    confidence: 0.5
+    citations: [Kredlow2022]
+    rationale: "PAG influence on amygdala gating (toy)."

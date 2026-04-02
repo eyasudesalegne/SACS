@@ -1,0 +1,24 @@
+{
+  "confounds": {
+    "common_drive_flag": true,
+    "notes": "Heuristics only. High values suggest common input/global signal may inflate correlations.",
+    "schema_version": 1,
+    "signals": {
+      "global_var_fraction": 0.873911479749337,
+      "mean_abs_corr": 0.9306931139624715,
+      "pc1_var_fraction": 0.9540383630421904
+    },
+    "warnings": [
+      "PC1 explains >55% of across-region variance (possible global/common-drive component).",
+      "Global signal variance is high relative to regional variance (possible common input).",
+      "Mean absolute correlation is high; interpret as functional coupling only."
+    ]
+  },
+  "disclaimer": "Functional connectivity (correlation; undirected; not causal).",
+  "method": "correlation",
+  "preprocessing": {
+    "demean": true,
+    "global_signal_removal": false
+  },
+  "schema_version": 1
+}

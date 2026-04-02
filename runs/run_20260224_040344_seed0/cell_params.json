@@ -1,0 +1,1408 @@
+{
+  "per_population": {
+    "AI_E": {
+      "class": "E",
+      "preset": "RS",
+      "rationale": "Regular-spiking excitatory (Izhikevich canonical motif).",
+      "sampling": {
+        "a": {
+          "bounds": [
+            0.005,
+            0.04
+          ],
+          "clip_frac": 0.0,
+          "mu": 0.02,
+          "sigma": 0.002
+        },
+        "b": {
+          "bounds": [
+            0.1,
+            0.4
+          ],
+          "clip_frac": 0.0,
+          "mu": 0.2,
+          "sigma": 0.02
+        },
+        "c": {
+          "bounds": [
+            -75.0,
+            -50.0
+          ],
+          "clip_frac": 0.0,
+          "mu": -65.0,
+          "sigma": 2.0
+        },
+        "d": {
+          "bounds": [
+            0.5,
+            10.0
+          ],
+          "clip_frac": 0.0275,
+          "mu": 8.0,
+          "sigma": 1.0
+        }
+      },
+      "summary": {
+        "a": {
+          "mean": 0.01992676003977661,
+          "std": 0.0019902055218047167
+        },
+        "b": {
+          "mean": 0.19968428543646075,
+          "std": 0.02010740915329747
+        },
+        "c": {
+          "mean": -65.08730821485202,
+          "std": 1.8622027769365637
+        },
+        "d": {
+          "mean": 8.055264424715526,
+          "std": 0.9970660851735352
+        }
+      }
+    },
+    "BLA_E": {
+      "class": "E",
+      "preset": "RS",
+      "rationale": "Regular-spiking excitatory (Izhikevich canonical motif).",
+      "sampling": {
+        "a": {
+          "bounds": [
+            0.005,
+            0.04
+          ],
+          "clip_frac": 0.0,
+          "mu": 0.02,
+          "sigma": 0.002
+        },
+        "b": {
+          "bounds": [
+            0.1,
+            0.4
+          ],
+          "clip_frac": 0.0,
+          "mu": 0.2,
+          "sigma": 0.02
+        },
+        "c": {
+          "bounds": [
+            -75.0,
+            -50.0
+          ],
+          "clip_frac": 0.0,
+          "mu": -65.0,
+          "sigma": 2.0
+        },
+        "d": {
+          "bounds": [
+            0.5,
+            10.0
+          ],
+          "clip_frac": 0.02,
+          "mu": 8.0,
+          "sigma": 1.0
+        }
+      },
+      "summary": {
+        "a": {
+          "mean": 0.020171292103045996,
+          "std": 0.002025239311829386
+        },
+        "b": {
+          "mean": 0.2002716170955816,
+          "std": 0.020488975899459697
+        },
+        "c": {
+          "mean": -64.87838255070953,
+          "std": 1.8814382910148402
+        },
+        "d": {
+          "mean": 7.9650759697201154,
+          "std": 0.9905584298310935
+        }
+      }
+    },
+    "CA1_E": {
+      "class": "E",
+      "preset": "RS",
+      "rationale": "Regular-spiking excitatory (Izhikevich canonical motif).",
+      "sampling": {
+        "a": {
+          "bounds": [
+            0.005,
+            0.04
+          ],
+          "clip_frac": 0.0,
+          "mu": 0.02,
+          "sigma": 0.002
+        },
+        "b": {
+          "bounds": [
+            0.1,
+            0.4
+          ],
+          "clip_frac": 0.0,
+          "mu": 0.2,
+          "sigma": 0.02
+        },
+        "c": {
+          "bounds": [
+            -75.0,
+            -50.0
+          ],
+          "clip_frac": 0.0,
+          "mu": -65.0,
+          "sigma": 2.0
+        },
+        "d": {
+          "bounds": [
+            0.5,
+            10.0
+          ],
+          "clip_frac": 0.025,
+          "mu": 8.0,
+          "sigma": 1.0
+        }
+      },
+      "summary": {
+        "a": {
+          "mean": 0.02007779722897332,
+          "std": 0.0020323581222521565
+        },
+        "b": {
+          "mean": 0.20048460691823414,
+          "std": 0.02005425640414726
+        },
+        "c": {
+          "mean": -64.91361399114858,
+          "std": 1.9989850475623352
+        },
+        "d": {
+          "mean": 8.070592564119936,
+          "std": 0.9829782030599753
+        }
+      }
+    },
+    "CA3_E": {
+      "class": "E",
+      "preset": "RS",
+      "rationale": "Regular-spiking excitatory (Izhikevich canonical motif).",
+      "sampling": {
+        "a": {
+          "bounds": [
+            0.005,
+            0.04
+          ],
+          "clip_frac": 0.0,
+          "mu": 0.02,
+          "sigma": 0.002
+        },
+        "b": {
+          "bounds": [
+            0.1,
+            0.4
+          ],
+          "clip_frac": 0.0,
+          "mu": 0.2,
+          "sigma": 0.02
+        },
+        "c": {
+          "bounds": [
+            -75.0,
+            -50.0
+          ],
+          "clip_frac": 0.0,
+          "mu": -65.0,
+          "sigma": 2.0
+        },
+        "d": {
+          "bounds": [
+            0.5,
+            10.0
+          ],
+          "clip_frac": 0.01,
+          "mu": 8.0,
+          "sigma": 1.0
+        }
+      },
+      "summary": {
+        "a": {
+          "mean": 0.020083866975090996,
+          "std": 0.0019606943585479555
+        },
+        "b": {
+          "mean": 0.2000019570599363,
+          "std": 0.019897382639482774
+        },
+        "c": {
+          "mean": -64.9077971907972,
+          "std": 1.8853803518274599
+        },
+        "d": {
+          "mean": 7.94361403319944,
+          "std": 0.9852350652962862
+        }
+      }
+    },
+    "CeA_I": {
+      "class": "I",
+      "preset": "FS",
+      "rationale": "Fast-spiking inhibitory (Izhikevich canonical motif).",
+      "sampling": {
+        "a": {
+          "bounds": [
+            0.02,
+            0.2
+          ],
+          "clip_frac": 0.0,
+          "mu": 0.1,
+          "sigma": 0.01
+        },
+        "b": {
+          "bounds": [
+            0.1,
+            0.4
+          ],
+          "clip_frac": 0.0,
+          "mu": 0.2,
+          "sigma": 0.02
+        },
+        "c": {
+          "bounds": [
+            -75.0,
+            -50.0
+          ],
+          "clip_frac": 0.0,
+          "mu": -65.0,
+          "sigma": 2.0
+        },
+        "d": {
+          "bounds": [
+            0.5,
+            10.0
+          ],
+          "clip_frac": 0.01,
+          "mu": 2.0,
+          "sigma": 0.5
+        }
+      },
+      "summary": {
+        "a": {
+          "mean": 0.10022986419619619,
+          "std": 0.009628930714381536
+        },
+        "b": {
+          "mean": 0.20327119541418726,
+          "std": 0.018916252449671555
+        },
+        "c": {
+          "mean": -65.42612200929628,
+          "std": 1.8716995426857093
+        },
+        "d": {
+          "mean": 1.9521330057770947,
+          "std": 0.5050283776954709
+        }
+      }
+    },
+    "DG_E": {
+      "class": "E",
+      "preset": "RS",
+      "rationale": "Regular-spiking excitatory (Izhikevich canonical motif).",
+      "sampling": {
+        "a": {
+          "bounds": [
+            0.005,
+            0.04
+          ],
+          "clip_frac": 0.0,
+          "mu": 0.02,
+          "sigma": 0.002
+        },
+        "b": {
+          "bounds": [
+            0.1,
+            0.4
+          ],
+          "clip_frac": 0.0,
+          "mu": 0.2,
+          "sigma": 0.02
+        },
+        "c": {
+          "bounds": [
+            -75.0,
+            -50.0
+          ],
+          "clip_frac": 0.0,
+          "mu": -65.0,
+          "sigma": 2.0
+        },
+        "d": {
+          "bounds": [
+            0.5,
+            10.0
+          ],
+          "clip_frac": 0.0325,
+          "mu": 8.0,
+          "sigma": 1.0
+        }
+      },
+      "summary": {
+        "a": {
+          "mean": 0.019973893861020366,
+          "std": 0.002012901272347648
+        },
+        "b": {
+          "mean": 0.19982958118861935,
+          "std": 0.020476749072530418
+        },
+        "c": {
+          "mean": -65.04032870262377,
+          "std": 1.9561305410894803
+        },
+        "d": {
+          "mean": 8.03142260684452,
+          "std": 1.0004838992032619
+        }
+      }
+    },
+    "DLPFC_E": {
+      "class": "E",
+      "preset": "RS",
+      "rationale": "Regular-spiking excitatory (Izhikevich canonical motif).",
+      "sampling": {
+        "a": {
+          "bounds": [
+            0.005,
+            0.04
+          ],
+          "clip_frac": 0.0,
+          "mu": 0.02,
+          "sigma": 0.002
+        },
+        "b": {
+          "bounds": [
+            0.1,
+            0.4
+          ],
+          "clip_frac": 0.0,
+          "mu": 0.2,
+          "sigma": 0.02
+        },
+        "c": {
+          "bounds": [
+            -75.0,
+            -50.0
+          ],
+          "clip_frac": 0.0,
+          "mu": -65.0,
+          "sigma": 2.0
+        },
+        "d": {
+          "bounds": [
+            0.5,
+            10.0
+          ],
+          "clip_frac": 0.0325,
+          "mu": 8.0,
+          "sigma": 1.0
+        }
+      },
+      "summary": {
+        "a": {
+          "mean": 0.01993905623810179,
+          "std": 0.002001788492257701
+        },
+        "b": {
+          "mean": 0.19961338123691172,
+          "std": 0.01981123049843531
+        },
+        "c": {
+          "mean": -65.02849469951417,
+          "std": 1.9779224450269817
+        },
+        "d": {
+          "mean": 7.962545953316818,
+          "std": 1.0166839872267257
+        }
+      }
+    },
+    "LA_E": {
+      "class": "E",
+      "preset": "RS",
+      "rationale": "Regular-spiking excitatory (Izhikevich canonical motif).",
+      "sampling": {
+        "a": {
+          "bounds": [
+            0.005,
+            0.04
+          ],
+          "clip_frac": 0.0,
+          "mu": 0.02,
+          "sigma": 0.002
+        },
+        "b": {
+          "bounds": [
+            0.1,
+            0.4
+          ],
+          "clip_frac": 0.0,
+          "mu": 0.2,
+          "sigma": 0.02
+        },
+        "c": {
+          "bounds": [
+            -75.0,
+            -50.0
+          ],
+          "clip_frac": 0.0,
+          "mu": -65.0,
+          "sigma": 2.0
+        },
+        "d": {
+          "bounds": [
+            0.5,
+            10.0
+          ],
+          "clip_frac": 0.0125,
+          "mu": 8.0,
+          "sigma": 1.0
+        }
+      },
+      "summary": {
+        "a": {
+          "mean": 0.020156288873104965,
+          "std": 0.001970290083238239
+        },
+        "b": {
+          "mean": 0.20063992826328772,
+          "std": 0.020612940058947694
+        },
+        "c": {
+          "mean": -64.9521634684448,
+          "std": 1.9281517051705257
+        },
+        "d": {
+          "mean": 7.964334686828107,
+          "std": 0.9506208697745703
+        }
+      }
+    },
+    "OFC_E": {
+      "class": "E",
+      "preset": "RS",
+      "rationale": "Regular-spiking excitatory (Izhikevich canonical motif).",
+      "sampling": {
+        "a": {
+          "bounds": [
+            0.005,
+            0.04
+          ],
+          "clip_frac": 0.0,
+          "mu": 0.02,
+          "sigma": 0.002
+        },
+        "b": {
+          "bounds": [
+            0.1,
+            0.4
+          ],
+          "clip_frac": 0.0,
+          "mu": 0.2,
+          "sigma": 0.02
+        },
+        "c": {
+          "bounds": [
+            -75.0,
+            -50.0
+          ],
+          "clip_frac": 0.0,
+          "mu": -65.0,
+          "sigma": 2.0
+        },
+        "d": {
+          "bounds": [
+            0.5,
+            10.0
+          ],
+          "clip_frac": 0.0325,
+          "mu": 8.0,
+          "sigma": 1.0
+        }
+      },
+      "summary": {
+        "a": {
+          "mean": 0.02011203076863169,
+          "std": 0.0019585152773539554
+        },
+        "b": {
+          "mean": 0.19998437413645212,
+          "std": 0.020359880068190134
+        },
+        "c": {
+          "mean": -65.08717155449274,
+          "std": 2.122102227972627
+        },
+        "d": {
+          "mean": 7.995609905290653,
+          "std": 1.0245770000128052
+        }
+      }
+    },
+    "PI_E": {
+      "class": "E",
+      "preset": "RS",
+      "rationale": "Regular-spiking excitatory (Izhikevich canonical motif).",
+      "sampling": {
+        "a": {
+          "bounds": [
+            0.005,
+            0.04
+          ],
+          "clip_frac": 0.0,
+          "mu": 0.02,
+          "sigma": 0.002
+        },
+        "b": {
+          "bounds": [
+            0.1,
+            0.4
+          ],
+          "clip_frac": 0.0,
+          "mu": 0.2,
+          "sigma": 0.02
+        },
+        "c": {
+          "bounds": [
+            -75.0,
+            -50.0
+          ],
+          "clip_frac": 0.0,
+          "mu": -65.0,
+          "sigma": 2.0
+        },
+        "d": {
+          "bounds": [
+            0.5,
+            10.0
+          ],
+          "clip_frac": 0.0275,
+          "mu": 8.0,
+          "sigma": 1.0
+        }
+      },
+      "summary": {
+        "a": {
+          "mean": 0.020210829604753434,
+          "std": 0.0018994994888474706
+        },
+        "b": {
+          "mean": 0.2012552479745992,
+          "std": 0.021660047462623577
+        },
+        "c": {
+          "mean": -65.04867626759902,
+          "std": 1.992609783424959
+        },
+        "d": {
+          "mean": 7.982774321066866,
+          "std": 0.9977400805609987
+        }
+      }
+    },
+    "Subiculum_E": {
+      "class": "E",
+      "preset": "RS",
+      "rationale": "Regular-spiking excitatory (Izhikevich canonical motif).",
+      "sampling": {
+        "a": {
+          "bounds": [
+            0.005,
+            0.04
+          ],
+          "clip_frac": 0.0,
+          "mu": 0.02,
+          "sigma": 0.002
+        },
+        "b": {
+          "bounds": [
+            0.1,
+            0.4
+          ],
+          "clip_frac": 0.0,
+          "mu": 0.2,
+          "sigma": 0.02
+        },
+        "c": {
+          "bounds": [
+            -75.0,
+            -50.0
+          ],
+          "clip_frac": 0.0,
+          "mu": -65.0,
+          "sigma": 2.0
+        },
+        "d": {
+          "bounds": [
+            0.5,
+            10.0
+          ],
+          "clip_frac": 0.0225,
+          "mu": 8.0,
+          "sigma": 1.0
+        }
+      },
+      "summary": {
+        "a": {
+          "mean": 0.020051394191623537,
+          "std": 0.001983322689539975
+        },
+        "b": {
+          "mean": 0.1980675282826519,
+          "std": 0.01982733546215393
+        },
+        "c": {
+          "mean": -65.19013208039372,
+          "std": 2.094179141176889
+        },
+        "d": {
+          "mean": 8.087577548929348,
+          "std": 0.9566991756606426
+        }
+      }
+    },
+    "aBNST_E": {
+      "class": "E",
+      "preset": "RS",
+      "rationale": "Regular-spiking excitatory (Izhikevich canonical motif).",
+      "sampling": {
+        "a": {
+          "bounds": [
+            0.005,
+            0.04
+          ],
+          "clip_frac": 0.0,
+          "mu": 0.02,
+          "sigma": 0.002
+        },
+        "b": {
+          "bounds": [
+            0.1,
+            0.4
+          ],
+          "clip_frac": 0.0,
+          "mu": 0.2,
+          "sigma": 0.02
+        },
+        "c": {
+          "bounds": [
+            -75.0,
+            -50.0
+          ],
+          "clip_frac": 0.0,
+          "mu": -65.0,
+          "sigma": 2.0
+        },
+        "d": {
+          "bounds": [
+            0.5,
+            10.0
+          ],
+          "clip_frac": 0.015,
+          "mu": 8.0,
+          "sigma": 1.0
+        }
+      },
+      "summary": {
+        "a": {
+          "mean": 0.019814963414535793,
+          "std": 0.0020362465698194536
+        },
+        "b": {
+          "mean": 0.19990489788182547,
+          "std": 0.019921648620290583
+        },
+        "c": {
+          "mean": -64.87852490697463,
+          "std": 1.9802006685983222
+        },
+        "d": {
+          "mean": 7.951639736438243,
+          "std": 0.9296274123032496
+        }
+      }
+    },
+    "dACC_E": {
+      "class": "E",
+      "preset": "RS",
+      "rationale": "Regular-spiking excitatory (Izhikevich canonical motif).",
+      "sampling": {
+        "a": {
+          "bounds": [
+            0.005,
+            0.04
+          ],
+          "clip_frac": 0.0,
+          "mu": 0.02,
+          "sigma": 0.002
+        },
+        "b": {
+          "bounds": [
+            0.1,
+            0.4
+          ],
+          "clip_frac": 0.0,
+          "mu": 0.2,
+          "sigma": 0.02
+        },
+        "c": {
+          "bounds": [
+            -75.0,
+            -50.0
+          ],
+          "clip_frac": 0.0,
+          "mu": -65.0,
+          "sigma": 2.0
+        },
+        "d": {
+          "bounds": [
+            0.5,
+            10.0
+          ],
+          "clip_frac": 0.015,
+          "mu": 8.0,
+          "sigma": 1.0
+        }
+      },
+      "summary": {
+        "a": {
+          "mean": 0.019854084429233504,
+          "std": 0.0020568280679356763
+        },
+        "b": {
+          "mean": 0.19960451516946381,
+          "std": 0.020418076005766634
+        },
+        "c": {
+          "mean": -65.10383563579288,
+          "std": 1.9756427237037182
+        },
+        "d": {
+          "mean": 7.934168358599693,
+          "std": 0.9575168145045839
+        }
+      }
+    },
+    "dACC_I": {
+      "class": "I",
+      "preset": "FS",
+      "rationale": "Fast-spiking inhibitory (Izhikevich canonical motif).",
+      "sampling": {
+        "a": {
+          "bounds": [
+            0.02,
+            0.2
+          ],
+          "clip_frac": 0.0,
+          "mu": 0.1,
+          "sigma": 0.01
+        },
+        "b": {
+          "bounds": [
+            0.1,
+            0.4
+          ],
+          "clip_frac": 0.0,
+          "mu": 0.2,
+          "sigma": 0.02
+        },
+        "c": {
+          "bounds": [
+            -75.0,
+            -50.0
+          ],
+          "clip_frac": 0.0,
+          "mu": -65.0,
+          "sigma": 2.0
+        },
+        "d": {
+          "bounds": [
+            0.5,
+            10.0
+          ],
+          "clip_frac": 0.0,
+          "mu": 2.0,
+          "sigma": 0.5
+        }
+      },
+      "summary": {
+        "a": {
+          "mean": 0.09956128670809497,
+          "std": 0.010432766430941688
+        },
+        "b": {
+          "mean": 0.20079224642026297,
+          "std": 0.01772683565336279
+        },
+        "c": {
+          "mean": -65.09795433053469,
+          "std": 1.6022237695166983
+        },
+        "d": {
+          "mean": 2.014295474805421,
+          "std": 0.5249663763859926
+        }
+      }
+    },
+    "dPAG_E": {
+      "class": "E",
+      "preset": "RS",
+      "rationale": "Regular-spiking excitatory (Izhikevich canonical motif).",
+      "sampling": {
+        "a": {
+          "bounds": [
+            0.005,
+            0.04
+          ],
+          "clip_frac": 0.0,
+          "mu": 0.02,
+          "sigma": 0.002
+        },
+        "b": {
+          "bounds": [
+            0.1,
+            0.4
+          ],
+          "clip_frac": 0.0,
+          "mu": 0.2,
+          "sigma": 0.02
+        },
+        "c": {
+          "bounds": [
+            -75.0,
+            -50.0
+          ],
+          "clip_frac": 0.0,
+          "mu": -65.0,
+          "sigma": 2.0
+        },
+        "d": {
+          "bounds": [
+            0.5,
+            10.0
+          ],
+          "clip_frac": 0.0325,
+          "mu": 8.0,
+          "sigma": 1.0
+        }
+      },
+      "summary": {
+        "a": {
+          "mean": 0.02004162934415763,
+          "std": 0.0021338360244489672
+        },
+        "b": {
+          "mean": 0.20094279059937933,
+          "std": 0.019626507677048263
+        },
+        "c": {
+          "mean": -65.04262528677576,
+          "std": 1.9756471177252037
+        },
+        "d": {
+          "mean": 8.048111164575866,
+          "std": 0.9759383425183833
+        }
+      }
+    },
+    "lPAG_E": {
+      "class": "E",
+      "preset": "RS",
+      "rationale": "Regular-spiking excitatory (Izhikevich canonical motif).",
+      "sampling": {
+        "a": {
+          "bounds": [
+            0.005,
+            0.04
+          ],
+          "clip_frac": 0.0,
+          "mu": 0.02,
+          "sigma": 0.002
+        },
+        "b": {
+          "bounds": [
+            0.1,
+            0.4
+          ],
+          "clip_frac": 0.0,
+          "mu": 0.2,
+          "sigma": 0.02
+        },
+        "c": {
+          "bounds": [
+            -75.0,
+            -50.0
+          ],
+          "clip_frac": 0.0,
+          "mu": -65.0,
+          "sigma": 2.0
+        },
+        "d": {
+          "bounds": [
+            0.5,
+            10.0
+          ],
+          "clip_frac": 0.025,
+          "mu": 8.0,
+          "sigma": 1.0
+        }
+      },
+      "summary": {
+        "a": {
+          "mean": 0.020070159618346302,
+          "std": 0.0020046797386042083
+        },
+        "b": {
+          "mean": 0.20151846906510706,
+          "std": 0.01965207376011817
+        },
+        "c": {
+          "mean": -65.08233060933037,
+          "std": 2.0637831327754914
+        },
+        "d": {
+          "mean": 7.923304369449945,
+          "std": 0.9752851075229096
+        }
+      }
+    },
+    "mPFC_E": {
+      "class": "E",
+      "preset": "RS",
+      "rationale": "Regular-spiking excitatory (Izhikevich canonical motif).",
+      "sampling": {
+        "a": {
+          "bounds": [
+            0.005,
+            0.04
+          ],
+          "clip_frac": 0.0,
+          "mu": 0.02,
+          "sigma": 0.002
+        },
+        "b": {
+          "bounds": [
+            0.1,
+            0.4
+          ],
+          "clip_frac": 0.0,
+          "mu": 0.2,
+          "sigma": 0.02
+        },
+        "c": {
+          "bounds": [
+            -75.0,
+            -50.0
+          ],
+          "clip_frac": 0.0,
+          "mu": -65.0,
+          "sigma": 2.0
+        },
+        "d": {
+          "bounds": [
+            0.5,
+            10.0
+          ],
+          "clip_frac": 0.01,
+          "mu": 8.0,
+          "sigma": 1.0
+        }
+      },
+      "summary": {
+        "a": {
+          "mean": 0.02003019056119152,
+          "std": 0.0018877747072908405
+        },
+        "b": {
+          "mean": 0.2015528561653735,
+          "std": 0.019599393865762278
+        },
+        "c": {
+          "mean": -64.90663029383204,
+          "std": 2.1764596924461017
+        },
+        "d": {
+          "mean": 7.90890322280699,
+          "std": 0.9551814136432075
+        }
+      }
+    },
+    "mPFC_I": {
+      "class": "I",
+      "preset": "FS",
+      "rationale": "Fast-spiking inhibitory (Izhikevich canonical motif).",
+      "sampling": {
+        "a": {
+          "bounds": [
+            0.02,
+            0.2
+          ],
+          "clip_frac": 0.0,
+          "mu": 0.1,
+          "sigma": 0.01
+        },
+        "b": {
+          "bounds": [
+            0.1,
+            0.4
+          ],
+          "clip_frac": 0.0,
+          "mu": 0.2,
+          "sigma": 0.02
+        },
+        "c": {
+          "bounds": [
+            -75.0,
+            -50.0
+          ],
+          "clip_frac": 0.0,
+          "mu": -65.0,
+          "sigma": 2.0
+        },
+        "d": {
+          "bounds": [
+            0.5,
+            10.0
+          ],
+          "clip_frac": 0.0,
+          "mu": 2.0,
+          "sigma": 0.5
+        }
+      },
+      "summary": {
+        "a": {
+          "mean": 0.10110937814712613,
+          "std": 0.010290175636771263
+        },
+        "b": {
+          "mean": 0.2017441462469297,
+          "std": 0.01846673265887662
+        },
+        "c": {
+          "mean": -64.81592094539695,
+          "std": 2.085861112972739
+        },
+        "d": {
+          "mean": 2.0144329840865947,
+          "std": 0.48755111378267746
+        }
+      }
+    },
+    "pBNST_E": {
+      "class": "E",
+      "preset": "RS",
+      "rationale": "Regular-spiking excitatory (Izhikevich canonical motif).",
+      "sampling": {
+        "a": {
+          "bounds": [
+            0.005,
+            0.04
+          ],
+          "clip_frac": 0.0,
+          "mu": 0.02,
+          "sigma": 0.002
+        },
+        "b": {
+          "bounds": [
+            0.1,
+            0.4
+          ],
+          "clip_frac": 0.0,
+          "mu": 0.2,
+          "sigma": 0.02
+        },
+        "c": {
+          "bounds": [
+            -75.0,
+            -50.0
+          ],
+          "clip_frac": 0.0,
+          "mu": -65.0,
+          "sigma": 2.0
+        },
+        "d": {
+          "bounds": [
+            0.5,
+            10.0
+          ],
+          "clip_frac": 0.015,
+          "mu": 8.0,
+          "sigma": 1.0
+        }
+      },
+      "summary": {
+        "a": {
+          "mean": 0.019903314989534508,
+          "std": 0.001952269503247571
+        },
+        "b": {
+          "mean": 0.1993454043911315,
+          "std": 0.01912061435803808
+        },
+        "c": {
+          "mean": -64.95275472663124,
+          "std": 2.0763906005279242
+        },
+        "d": {
+          "mean": 7.996061877234316,
+          "std": 0.9843638716521844
+        }
+      }
+    },
+    "rACC_E": {
+      "class": "E",
+      "preset": "RS",
+      "rationale": "Regular-spiking excitatory (Izhikevich canonical motif).",
+      "sampling": {
+        "a": {
+          "bounds": [
+            0.005,
+            0.04
+          ],
+          "clip_frac": 0.0,
+          "mu": 0.02,
+          "sigma": 0.002
+        },
+        "b": {
+          "bounds": [
+            0.1,
+            0.4
+          ],
+          "clip_frac": 0.0,
+          "mu": 0.2,
+          "sigma": 0.02
+        },
+        "c": {
+          "bounds": [
+            -75.0,
+            -50.0
+          ],
+          "clip_frac": 0.0,
+          "mu": -65.0,
+          "sigma": 2.0
+        },
+        "d": {
+          "bounds": [
+            0.5,
+            10.0
+          ],
+          "clip_frac": 0.02,
+          "mu": 8.0,
+          "sigma": 1.0
+        }
+      },
+      "summary": {
+        "a": {
+          "mean": 0.02023682873797541,
+          "std": 0.001945784978671899
+        },
+        "b": {
+          "mean": 0.19807103424628825,
+          "std": 0.020576305992567066
+        },
+        "c": {
+          "mean": -64.9337961083659,
+          "std": 1.878786544713032
+        },
+        "d": {
+          "mean": 7.9623775917252795,
+          "std": 0.9605439738052264
+        }
+      }
+    },
+    "vlPAG_E": {
+      "class": "E",
+      "preset": "RS",
+      "rationale": "Regular-spiking excitatory (Izhikevich canonical motif).",
+      "sampling": {
+        "a": {
+          "bounds": [
+            0.005,
+            0.04
+          ],
+          "clip_frac": 0.0,
+          "mu": 0.02,
+          "sigma": 0.002
+        },
+        "b": {
+          "bounds": [
+            0.1,
+            0.4
+          ],
+          "clip_frac": 0.0,
+          "mu": 0.2,
+          "sigma": 0.02
+        },
+        "c": {
+          "bounds": [
+            -75.0,
+            -50.0
+          ],
+          "clip_frac": 0.0,
+          "mu": -65.0,
+          "sigma": 2.0
+        },
+        "d": {
+          "bounds": [
+            0.5,
+            10.0
+          ],
+          "clip_frac": 0.0225,
+          "mu": 8.0,
+          "sigma": 1.0
+        }
+      },
+      "summary": {
+        "a": {
+          "mean": 0.019873082435113626,
+          "std": 0.0018001597415761776
+        },
+        "b": {
+          "mean": 0.19757030505751086,
+          "std": 0.01995680921561824
+        },
+        "c": {
+          "mean": -64.94596883897617,
+          "std": 1.957346856362627
+        },
+        "d": {
+          "mean": 7.9922143089644475,
+          "std": 1.0004565321234433
+        }
+      }
+    },
+    "vmPFC_E": {
+      "class": "E",
+      "preset": "RS",
+      "rationale": "Regular-spiking excitatory (Izhikevich canonical motif).",
+      "sampling": {
+        "a": {
+          "bounds": [
+            0.005,
+            0.04
+          ],
+          "clip_frac": 0.0,
+          "mu": 0.02,
+          "sigma": 0.002
+        },
+        "b": {
+          "bounds": [
+            0.1,
+            0.4
+          ],
+          "clip_frac": 0.0,
+          "mu": 0.2,
+          "sigma": 0.02
+        },
+        "c": {
+          "bounds": [
+            -75.0,
+            -50.0
+          ],
+          "clip_frac": 0.0,
+          "mu": -65.0,
+          "sigma": 2.0
+        },
+        "d": {
+          "bounds": [
+            0.5,
+            10.0
+          ],
+          "clip_frac": 0.03,
+          "mu": 8.0,
+          "sigma": 1.0
+        }
+      },
+      "summary": {
+        "a": {
+          "mean": 0.0200073141195129,
+          "std": 0.0021364524708897374
+        },
+        "b": {
+          "mean": 0.20108718529960887,
+          "std": 0.019953183858022614
+        },
+        "c": {
+          "mean": -65.10852000273691,
+          "std": 2.020254471457142
+        },
+        "d": {
+          "mean": 8.03822395169513,
+          "std": 0.9592202345942236
+        }
+      }
+    },
+    "vmPFC_I": {
+      "class": "I",
+      "preset": "FS",
+      "rationale": "Fast-spiking inhibitory (Izhikevich canonical motif).",
+      "sampling": {
+        "a": {
+          "bounds": [
+            0.02,
+            0.2
+          ],
+          "clip_frac": 0.0,
+          "mu": 0.1,
+          "sigma": 0.01
+        },
+        "b": {
+          "bounds": [
+            0.1,
+            0.4
+          ],
+          "clip_frac": 0.0,
+          "mu": 0.2,
+          "sigma": 0.02
+        },
+        "c": {
+          "bounds": [
+            -75.0,
+            -50.0
+          ],
+          "clip_frac": 0.0,
+          "mu": -65.0,
+          "sigma": 2.0
+        },
+        "d": {
+          "bounds": [
+            0.5,
+            10.0
+          ],
+          "clip_frac": 0.0,
+          "mu": 2.0,
+          "sigma": 0.5
+        }
+      },
+      "summary": {
+        "a": {
+          "mean": 0.10052416238221447,
+          "std": 0.010141279122808367
+        },
+        "b": {
+          "mean": 0.19983693607498318,
+          "std": 0.021440768051663537
+        },
+        "c": {
+          "mean": -64.9914737507701,
+          "std": 1.873304032942303
+        },
+        "d": {
+          "mean": 1.9768609148184382,
+          "std": 0.4900300937999005
+        }
+      }
+    }
+  },
+  "schema_version": "1.0"
+}

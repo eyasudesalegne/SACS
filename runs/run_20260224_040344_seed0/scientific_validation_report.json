@@ -1,0 +1,71 @@
+{
+  "checks": [
+    {
+      "id": "severity_increases_anxiety",
+      "message": "seed_sweep_table.csv missing",
+      "status": "skip",
+      "value": null
+    },
+    {
+      "id": "treatment_decreases_anxiety",
+      "message": "seed_sweep_table.csv missing",
+      "status": "skip",
+      "value": null
+    },
+    {
+      "id": "rates_amy_rate_hz_range",
+      "message": "Mean amy_rate_hz within declared range",
+      "status": "pass",
+      "threshold": {
+        "max": 200.0,
+        "min": 0.0
+      },
+      "value": 25.92246072743659
+    },
+    {
+      "id": "rates_pfc_rate_hz_range",
+      "message": "Mean pfc_rate_hz within declared range",
+      "status": "pass",
+      "threshold": {
+        "max": 200.0,
+        "min": 0.0
+      },
+      "value": 23.292717938237598
+    },
+    {
+      "id": "pathology_current_run",
+      "message": "No obvious pathological flags detected in current run.",
+      "status": "pass",
+      "value": {
+        "flags": [],
+        "values": {
+          "anxiety_saturation_frac": 0.0,
+          "mean_amy_rate_hz": 25.92246072743659,
+          "mean_pfc_rate_hz": 23.292717938237598
+        }
+      }
+    },
+    {
+      "id": "negative_probe_inhibition_removed",
+      "message": "Skipped negative probe during GUI session (set BRAIN_SIM_ALLOW_VALIDATION_PROBES=1 to enable).",
+      "status": "skip",
+      "value": null
+    }
+  ],
+  "created_utc": "2026-02-24T01:03:46+00:00",
+  "disclaimers": [
+    "This is hypothesis exploration, not clinical inference.",
+    "Functional connectivity is correlation; not causal.",
+    "Calibration \u2260 biological inference."
+  ],
+  "inputs_used": [
+    "records.npz"
+  ],
+  "notes": [
+    "Scientific sanity checks encode declared qualitative directions and detect obvious pathology.",
+    "PASS/WARN/FAIL refer to internal consistency with declared targets, not biological truth."
+  ],
+  "overall_status": "pass",
+  "run_dir": "E:\\GAD\\runs\\.tmp_run_20260224_040344_seed0",
+  "schema_version": 1
+}

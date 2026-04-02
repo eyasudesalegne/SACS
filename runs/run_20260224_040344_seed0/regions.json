@@ -1,0 +1,82 @@
+{
+  "AI": {
+    "global_offset": 0,
+    "neuron_count": 400
+  },
+  "BLA": {
+    "global_offset": 400,
+    "neuron_count": 400
+  },
+  "CA1": {
+    "global_offset": 800,
+    "neuron_count": 400
+  },
+  "CA3": {
+    "global_offset": 1200,
+    "neuron_count": 400
+  },
+  "CeA": {
+    "global_offset": 1600,
+    "neuron_count": 100
+  },
+  "DG": {
+    "global_offset": 1700,
+    "neuron_count": 400
+  },
+  "DLPFC": {
+    "global_offset": 2100,
+    "neuron_count": 400
+  },
+  "LA": {
+    "global_offset": 2500,
+    "neuron_count": 400
+  },
+  "OFC": {
+    "global_offset": 2900,
+    "neuron_count": 400
+  },
+  "PI": {
+    "global_offset": 3300,
+    "neuron_count": 400
+  },
+  "Subiculum": {
+    "global_offset": 3700,
+    "neuron_count": 400
+  },
+  "aBNST": {
+    "global_offset": 4100,
+    "neuron_count": 400
+  },
+  "dACC": {
+    "global_offset": 4500,
+    "neuron_count": 500
+  },
+  "dPAG": {
+    "global_offset": 5000,
+    "neuron_count": 400
+  },
+  "lPAG": {
+    "global_offset": 5400,
+    "neuron_count": 400
+  },
+  "mPFC": {
+    "global_offset": 5800,
+    "neuron_count": 500
+  },
+  "pBNST": {
+    "global_offset": 6300,
+    "neuron_count": 400
+  },
+  "rACC": {
+    "global_offset": 6700,
+    "neuron_count": 400
+  },
+  "vlPAG": {
+    "global_offset": 7100,
+    "neuron_count": 400
+  },
+  "vmPFC": {
+    "global_offset": 7500,
+    "neuron_count": 500
+  }
+}

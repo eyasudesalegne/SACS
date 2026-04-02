@@ -1,0 +1,49 @@
+{
+  "eps": 0.001,
+  "per_neuromod": {
+    "5-HT": {
+      "phasic_high": 0.0,
+      "phasic_low": 0.29499999999999954,
+      "tonic_high": 0.0,
+      "tonic_low": 0.0,
+      "total_high": 0.0,
+      "total_low": 0.0
+    },
+    "ACh": {
+      "phasic_high": 0.0,
+      "phasic_low": 0.31499999999999945,
+      "tonic_high": 0.0,
+      "tonic_low": 0.0,
+      "total_high": 0.0,
+      "total_low": 0.0
+    },
+    "DA": {
+      "phasic_high": 0.0,
+      "phasic_low": 0.059999999999999956,
+      "tonic_high": 0.0,
+      "tonic_low": 0.0,
+      "total_high": 0.0,
+      "total_low": 0.0
+    },
+    "GABA": {
+      "phasic_high": 0.0,
+      "phasic_low": 0.10999999999999996,
+      "tonic_high": 0.0,
+      "tonic_low": 0.0,
+      "total_high": 0.0,
+      "total_low": 0.0
+    },
+    "NE": {
+      "phasic_high": 0.0,
+      "phasic_low": 0.17499999999999996,
+      "tonic_high": 0.0,
+      "tonic_low": 0.0,
+      "total_high": 0.0,
+      "total_low": 0.0
+    }
+  },
+  "schema_version": "1.0",
+  "total_time_s": 10.000000000000007,
+  "warn_fraction": 0.02,
+  "warnings": []
+}

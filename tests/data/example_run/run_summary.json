@@ -1,0 +1,10 @@
+{
+  "schema_version": "1.0",
+  "run": {
+    "dt": 0.1,
+    "duration": 1.0,
+    "seed": 0,
+    "neuron_scale": 0.1,
+    "plasticity_enabled": false
+  }
+}

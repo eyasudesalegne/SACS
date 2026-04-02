@@ -1,0 +1,309 @@
+[run]
+dt = 0.001
+# Keep the default demo runtime comfortably short so
+# `python -m brain_sim.cli run --config default --out runs/demo`
+# reliably completes in constrained environments.
+duration = 1.0
+
+# Set 1 (Dale's law): connectome selection (path reserved for future ingestion)
+connectome_mode = "builtin_typed"
+connectome_path = ""
+
+[run.connectome]
+# Set 7: connectome ingestion
+# - source="builtin": use packaged built-in connectome (default)
+# - source="file": load from CSV/JSON at path
+source = "builtin"
+path = ""
+
+# Delay derivation when connectome edges provide tract_length_mm (and no explicit delay_ms_*)
+conduction_velocity_mps_mean = 3.0
+conduction_velocity_mps_std = 1.0
+
+[run.connectome.conduction_velocity_mps_clip]
+min = 0.2
+max = 10.0
+
+[run.connectome.delay_ms_clip]
+min = 0.5
+max = 50.0
+
+## NOTE (TOML): Python's tomllib does not allow re-declaring the same table.
+## Keep the [run] table declared once (at top of file) and use dotted keys below.
+run.seed = 0
+run.neuron_scale = 0.1
+run.max_synapses_per_pre = 10
+run.max_post_samples = 80
+run.plasticity_enabled = true
+run.log_every_steps = 200
+run.record_weights_every_steps = 200
+run.homeo_every_steps = 50
+
+# Set 5: neuron model selection
+# - "izhikevich_1c": legacy single-compartment model (default for demo stability)
+# - "two_compartment": reduced soma+dendrite model (runtime-feasible)
+run.neuron_model = "izhikevich_1c"
+
+[run.two_compartment]
+# Only used when neuron_model="two_compartment"
+coupling_g = 0.05
+dend_tau_s = 0.02
+
+[run.two_compartment.nmda_nonlinearity]
+enabled = false
+gain = 0.0
+v_half_mV = -20.0
+slope_mV = 10.0
+
+[run.synapse_routing]
+# Only used when neuron_model="two_compartment"
+ampa_target = "dend"
+nmda_target = "dend"
+gaba_soma_frac = 0.7
+
+
+# Slow-subsystem time-compression (treatments / HPA / neuromodulators)
+run.physiology_time_scale = 1.0
+
+# Set 3: background noise model
+# - "conductance_ou": conductance-based OU background (default)
+# - "current_legacy": legacy injected-current noise
+# - "off": disable background noise
+run.bg_mode = "conductance_ou"
+
+[run.bg_ou]
+# Conductance OU parameters (stationary E-current std is roughly sigma_E*sqrt(tau_E/2)*(E_exc - V_rest))
+mu_E = 0.0
+sigma_E = 0.0015
+tau_E_s = 0.05
+
+mu_I = 0.0
+sigma_I = 0.0010
+tau_I_s = 0.05
+
+# Shared (correlated) fraction across neurons in a population (0..1). Defaults to 0 for backwards-like behavior.
+corr_frac = 0.0
+
+
+# Baseline tonic current bias (model units) for adult-like resting activity
+run.baseline_bias_exc = 8.0
+run.baseline_bias_inh = 4.0
+
+[run.synapse_params]
+# Conductance decay (seconds)
+tau_ampa = 0.005
+tau_nmda = 0.1
+tau_gaba = 0.01
+
+# STDP
+A_plus = 0.008
+A_minus = 0.010
+w_max = 5.0
+
+[run.external_drives]
+LA_E = 0.02
+BLA_E = 0.05
+DG_E = 0.03
+mPFC_E = 0.01
+
+# Set 2: bi-exponential receptor kinetics + NMDA Mg block + optional saturation
+[synapses.ampa]
+# seconds
+tau_rise_s = 0.001
+tau_decay_s = 0.005
+
+[synapses.gaba]
+# seconds
+tau_rise_s = 0.001
+tau_decay_s = 0.01
+
+[synapses.nmda]
+# seconds
+tau_rise_s = 0.005
+tau_decay_s = 0.1
+# extracellular magnesium concentration (mM) for Mg block
+mg_mM = 1.0
+
+[synapses.saturation]
+enabled = false
+# conductance caps (dimensionless model units)
+g_max_ampa = 10.0
+g_max_nmda = 10.0
+g_max_gaba = 10.0
+
+
+# Set 4: minimal subtype taxonomy + dynamic refractory parameters
+[run.subtypes.mapping]
+E = "RS"
+I = "FS"
+
+[run.subtypes.params.RS]
+# Regular-spiking excitatory: keep closer to previous global guard (15 ms)
+min_isi_ms = 15.0
+abs_refractory_ms = 10.0
+na_inact_tau_ms = 30.0
+na_spike_drop = 0.6
+na_min = 0.1
+
+[run.subtypes.params.FS]
+# Fast-spiking inhibitory: allow >100 Hz under strong drive
+min_isi_ms = 5.0
+abs_refractory_ms = 2.0
+na_inact_tau_ms = 10.0
+na_spike_drop = 0.4
+na_min = 0.2
+
+
+# Set 8: Plasticity mode switching (default preserves legacy pair-STDP demo)
+[run.plasticity]
+mode = "stdp_pair"  # "stdp_pair" | "three_factor" | "off"
+
+[run.plasticity.three_factor]
+elig_tau_s = 0.25
+lr = 0.001
+
+[run.plasticity.three_factor.gate_weights]
+DA = 1.0
+NE = 0.0
+5HT = 0.0
+Cort = 0.0
+
+[run.plasticity.three_factor.gate_clip]
+min = -1.0
+max = 1.0
+
+[run.plasticity.inhibitory]
+enabled = true
+target_hz = 2.0
+lr = 0.0001
+ema_tau_s = 0.25
+
+# ---------------------------
+# Set 9: structured neuromodulators (projection-based release/uptake)
+# ---------------------------
+[run.neuromod]
+noise_std = 0.005
+
+[run.neuromod.sources]
+DA = "VTA"
+NE = "LC"
+5HT = "DRN"
+
+[run.neuromod.release_gain]
+# Defaults keep demo stable by disabling projection-driven phasic release.
+DA = 0.0
+NE = 0.0
+5HT = 0.0
+
+[run.neuromod.uptake_rates]
+# Explicit uptake/reuptake rates (1/s). Preserves prior baseline: ext_input=0.02, uptake=0.1 => ~0.2.
+DA = 0.1
+NE = 0.1
+5HT = 0.1
+
+[run.neuromod.receptor_densities.default]
+"*" = 1.0
+
+
+# ---------------------------
+# Set 10: structured HPA axis (cortisol): circadian baseline + stress kernel + internal substepping
+# ---------------------------
+[run.hpa]
+enabled = true
+# Fixed internal integrator step (physiology seconds). This is independent of simulation dt.
+hpa_substep_s = 0.5
+
+[run.hpa.circadian]
+# Baseline cortisol component: base + amp*sin(2π*(t - phase)/24h)
+base = 0.2
+amp = 0.02
+phase_h = 8.0
+
+[run.hpa.stress_kernel]
+# Two-timescale stress kernel (seconds): prevents instantaneous cortisol jumps.
+tau_rise_s = 30.0
+tau_decay_s = 300.0
+
+[run.hpa.params]
+# Minimal explicit ODE params:
+#   dC_dev/dt = gain*S_eff/(1 + feedback*C_total) - decay*C_dev
+gain = 0.08
+decay = 0.0025
+feedback = 0.75
+
+
+# ---------------------------
+# Set 11: non-clinical latent-variable index (diagnostics only)
+# ---------------------------
+[run.index]
+enabled = true
+nonclinical_labels = true
+
+[run.index.latent_weights]
+arousal = 1.0
+threat_sensitivity = 1.0
+control_efficacy = 1.0
+
+[run.index.clamp]
+min = 0.0
+max = 1.0
+
+# -------------------------
+# Set 13: cell-type taxonomy (disabled by default)
+# -------------------------
+[run.cell_types]
+enabled = false
+
+[run.cell_types.subtype_ratios]
+# Example (disabled by default):
+# mPFC = {RS = 0.7, IB = 0.3}
+# AMY = {RS = 0.8, IB = 0.2}
+#
+# For inhibitory populations in a region:
+# AMY = {PV = 0.6, SOM = 0.3, VIP = 0.1}
+
+[run.cell_types.params]
+# Optional per-subtype overrides of Izhikevich (a,b,c,d) parameters.
+# RS = {a = 0.02, b = 0.2, c = -65, d = 8}
+
+
+# ---------------------------
+# Set 12: treatments (dose schedules + PK/PD + therapy sessions)
+# ---------------------------
+[run.treatment]
+# If null/absent, treatments are disabled and the demo should be unchanged.
+name = ""
+
+# Ordered list of dose events (physiology hours).
+# Example:
+# schedule = [
+#   {time_h=0.0, dose=10.0, route="oral"},
+#   {time_h=24.0, dose=10.0, route="oral"},
+# ]
+schedule = []
+
+# PK parameters (1st-order absorption/elimination)
+[run.treatment.pk]
+ka = 0.0002777777778 # 1/3600 s^-1
+ke = 0.0000080208333 # 1/(24h) s^-1
+V = 1.0
+
+# Drug-specific PD parameters (Emax/EC50) keyed by drug name
+[run.treatment.target_engagement]
+SSRI = {emax=1.0, ec50=1.0}
+SNRI = {emax=1.0, ec50=1.0}
+Benzodiazepine = {emax=1.0, ec50=1.0}
+
+# Downsample treatment trace rows (simulation steps)
+log_every_steps = 200
+
+[run.treatment.therapy]
+enabled = false
+schedule = []
+
+[run.treatment.therapy.targets]
+# Pathway names are interpreted by TreatmentManager; supported defaults:
+#   "PFC->AMY"  (PFC_E populations into amygdala targets)
+#   "AMY->PFC"  (limbic into PFC)
+pathways = ["PFC->AMY"]
+neuromod_gate_boost = 0.0

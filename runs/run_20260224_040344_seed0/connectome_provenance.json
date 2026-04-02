@@ -1,0 +1,997 @@
+{
+  "edges": [
+    {
+      "citation_tags": [
+        "Gold2014"
+      ],
+      "citations_expanded": {
+        "Gold2014": "Gold AL, Morey RA, McCarthy G. Amygdala\u2013Prefrontal Cortex Functional Connectivity During Threat-Induced Anxiety and Goal Distraction. Biological Psychiatry. 2015;77(4):394\u2013403. doi:10.1016/j.biopsych.2014.03.030"
+      },
+      "confidence": 0.55,
+      "delay_ms_mean": 1.0,
+      "delay_ms_std": 3.0,
+      "group": "insula_interoception",
+      "p_conn": 1.0,
+      "plasticity_scale": 1.0,
+      "post": "PI_E",
+      "pre": "AI_E",
+      "pre_cell_type": "E",
+      "rationale": "Interoceptive pathway proxy (AI\u2192PI).",
+      "synapse_type": "AMPA_NMDA",
+      "w_mean": 0.6,
+      "w_std": 0.06928203230275508
+    },
+    {
+      "citation_tags": [
+        "Gold2014"
+      ],
+      "citations_expanded": {
+        "Gold2014": "Gold AL, Morey RA, McCarthy G. Amygdala\u2013Prefrontal Cortex Functional Connectivity During Threat-Induced Anxiety and Goal Distraction. Biological Psychiatry. 2015;77(4):394\u2013403. doi:10.1016/j.biopsych.2014.03.030"
+      },
+      "confidence": 0.55,
+      "delay_ms_mean": 1.0028809453578582,
+      "delay_ms_std": 4.000028346805306,
+      "group": "insula_interoception",
+      "p_conn": 1.0,
+      "plasticity_scale": 1.0,
+      "post": "vmPFC_E",
+      "pre": "AI_E",
+      "pre_cell_type": "E",
+      "rationale": "Interoceptive influence on vmPFC appraisal (schematic).",
+      "synapse_type": "AMPA_NMDA",
+      "w_mean": 0.4,
+      "w_std": 0.04618802153517006
+    },
+    {
+      "citation_tags": [
+        "Gold2014",
+        "Kredlow2022"
+      ],
+      "citations_expanded": {
+        "Gold2014": "Gold AL, Morey RA, McCarthy G. Amygdala\u2013Prefrontal Cortex Functional Connectivity During Threat-Induced Anxiety and Goal Distraction. Biological Psychiatry. 2015;77(4):394\u2013403. doi:10.1016/j.biopsych.2014.03.030",
+        "Kredlow2022": "Kredlow MA, Fenster RJ, Laurent ES, Ressler KJ, Phelps EA. Prefrontal cortex, amygdala, and threat processing: implications for posttraumatic stress disorder. Neuropsychopharmacology. 2022;47:247\u2013259. doi:10.1038/s41386-021-01155-7"
+      },
+      "confidence": 0.7,
+      "delay_ms_mean": 1.0,
+      "delay_ms_std": 4.0,
+      "group": "amygdala_core",
+      "p_conn": 1.0,
+      "plasticity_scale": 1.1,
+      "post": "CeA_I",
+      "pre": "BLA_E",
+      "pre_cell_type": "E",
+      "rationale": "BLA excitatory influence on CeA inhibitory gate (toy).",
+      "synapse_type": "AMPA_NMDA",
+      "w_mean": 0.9,
+      "w_std": 0.10392304845413262
+    },
+    {
+      "citation_tags": [
+        "Gold2014",
+        "Kredlow2022"
+      ],
+      "citations_expanded": {
+        "Gold2014": "Gold AL, Morey RA, McCarthy G. Amygdala\u2013Prefrontal Cortex Functional Connectivity During Threat-Induced Anxiety and Goal Distraction. Biological Psychiatry. 2015;77(4):394\u2013403. doi:10.1016/j.biopsych.2014.03.030",
+        "Kredlow2022": "Kredlow MA, Fenster RJ, Laurent ES, Ressler KJ, Phelps EA. Prefrontal cortex, amygdala, and threat processing: implications for posttraumatic stress disorder. Neuropsychopharmacology. 2022;47:247\u2013259. doi:10.1038/s41386-021-01155-7"
+      },
+      "confidence": 0.6,
+      "delay_ms_mean": 1.074212011709975,
+      "delay_ms_std": 3.0043435617769396,
+      "group": "pfc_acc_regulation",
+      "p_conn": 1.0,
+      "plasticity_scale": 0.95,
+      "post": "dACC_E",
+      "pre": "BLA_E",
+      "pre_cell_type": "E",
+      "rationale": "Amygdala\u2013dACC coupling used for conflict/monitoring proxy (schematic).",
+      "synapse_type": "AMPA_NMDA",
+      "w_mean": 0.5,
+      "w_std": 0.05773502691896257
+    },
+    {
+      "citation_tags": [
+        "Gold2014",
+        "Kredlow2022"
+      ],
+      "citations_expanded": {
+        "Gold2014": "Gold AL, Morey RA, McCarthy G. Amygdala\u2013Prefrontal Cortex Functional Connectivity During Threat-Induced Anxiety and Goal Distraction. Biological Psychiatry. 2015;77(4):394\u2013403. doi:10.1016/j.biopsych.2014.03.030",
+        "Kredlow2022": "Kredlow MA, Fenster RJ, Laurent ES, Ressler KJ, Phelps EA. Prefrontal cortex, amygdala, and threat processing: implications for posttraumatic stress disorder. Neuropsychopharmacology. 2022;47:247\u2013259. doi:10.1038/s41386-021-01155-7"
+      },
+      "confidence": 0.6,
+      "delay_ms_mean": 1.1123246085433165,
+      "delay_ms_std": 4.005836085283736,
+      "group": "pfc_acc_regulation",
+      "p_conn": 1.0,
+      "plasticity_scale": 1.0,
+      "post": "mPFC_E",
+      "pre": "BLA_E",
+      "pre_cell_type": "E",
+      "rationale": "Amygdala\u2013mPFC coupling in threat appraisal/control (schematic).",
+      "synapse_type": "AMPA_NMDA",
+      "w_mean": 0.6,
+      "w_std": 0.06928203230275508
+    },
+    {
+      "citation_tags": [
+        "Kredlow2022"
+      ],
+      "citations_expanded": {
+        "Kredlow2022": "Kredlow MA, Fenster RJ, Laurent ES, Ressler KJ, Phelps EA. Prefrontal cortex, amygdala, and threat processing: implications for posttraumatic stress disorder. Neuropsychopharmacology. 2022;47:247\u2013259. doi:10.1038/s41386-021-01155-7"
+      },
+      "confidence": 0.6,
+      "delay_ms_mean": 1.0,
+      "delay_ms_std": 3.0,
+      "group": "hippocampus_context",
+      "p_conn": 1.0,
+      "plasticity_scale": 1.0,
+      "post": "Subiculum_E",
+      "pre": "CA1_E",
+      "pre_cell_type": "E",
+      "rationale": "Minimal trisynaptic loop (CA1\u2192Subiculum).",
+      "synapse_type": "AMPA_NMDA",
+      "w_mean": 0.9,
+      "w_std": 0.10392304845413262
+    },
+    {
+      "citation_tags": [
+        "Kredlow2022"
+      ],
+      "citations_expanded": {
+        "Kredlow2022": "Kredlow MA, Fenster RJ, Laurent ES, Ressler KJ, Phelps EA. Prefrontal cortex, amygdala, and threat processing: implications for posttraumatic stress disorder. Neuropsychopharmacology. 2022;47:247\u2013259. doi:10.1038/s41386-021-01155-7"
+      },
+      "confidence": 0.55,
+      "delay_ms_mean": 1.2103750938810196,
+      "delay_ms_std": 4.0134433523031845,
+      "group": "hippocampus_context",
+      "p_conn": 1.0,
+      "plasticity_scale": 1.0,
+      "post": "mPFC_E",
+      "pre": "CA1_E",
+      "pre_cell_type": "E",
+      "rationale": "Contextual modulation pathway (CA1\u2192mPFC, schematic).",
+      "synapse_type": "AMPA_NMDA",
+      "w_mean": 0.4,
+      "w_std": 0.04618802153517006
+    },
+    {
+      "citation_tags": [
+        "Kredlow2022"
+      ],
+      "citations_expanded": {
+        "Kredlow2022": "Kredlow MA, Fenster RJ, Laurent ES, Ressler KJ, Phelps EA. Prefrontal cortex, amygdala, and threat processing: implications for posttraumatic stress disorder. Neuropsychopharmacology. 2022;47:247\u2013259. doi:10.1038/s41386-021-01155-7"
+      },
+      "confidence": 0.6,
+      "delay_ms_mean": 1.0,
+      "delay_ms_std": 3.0,
+      "group": "hippocampus_context",
+      "p_conn": 1.0,
+      "plasticity_scale": 1.0,
+      "post": "CA1_E",
+      "pre": "CA3_E",
+      "pre_cell_type": "E",
+      "rationale": "Minimal trisynaptic loop (CA3\u2192CA1).",
+      "synapse_type": "AMPA_NMDA",
+      "w_mean": 0.8,
+      "w_std": 0.09237604307034011
+    },
+    {
+      "citation_tags": [
+        "Kredlow2022"
+      ],
+      "citations_expanded": {
+        "Kredlow2022": "Kredlow MA, Fenster RJ, Laurent ES, Ressler KJ, Phelps EA. Prefrontal cortex, amygdala, and threat processing: implications for posttraumatic stress disorder. Neuropsychopharmacology. 2022;47:247\u2013259. doi:10.1038/s41386-021-01155-7"
+      },
+      "confidence": 0.55,
+      "delay_ms_mean": 1.060716762829479,
+      "delay_ms_std": 3.0032703891670702,
+      "group": "amygdala_core",
+      "p_conn": 1.0,
+      "plasticity_scale": 1.0,
+      "post": "mPFC_I",
+      "pre": "CeA_I",
+      "pre_cell_type": "I",
+      "rationale": "Toy inhibitory feedback from amygdala output gate into mPFC interneuron pool.",
+      "synapse_type": "GABA_A",
+      "w_mean": 0.2,
+      "w_std": 0.02309401076758503
+    },
+    {
+      "citation_tags": [
+        "Kredlow2022"
+      ],
+      "citations_expanded": {
+        "Kredlow2022": "Kredlow MA, Fenster RJ, Laurent ES, Ressler KJ, Phelps EA. Prefrontal cortex, amygdala, and threat processing: implications for posttraumatic stress disorder. Neuropsychopharmacology. 2022;47:247\u2013259. doi:10.1038/s41386-021-01155-7"
+      },
+      "confidence": 0.55,
+      "delay_ms_mean": 1.031740627161593,
+      "delay_ms_std": 3.0012991519871255,
+      "group": "amygdala_core",
+      "p_conn": 1.0,
+      "plasticity_scale": 1.0,
+      "post": "vmPFC_I",
+      "pre": "CeA_I",
+      "pre_cell_type": "I",
+      "rationale": "Toy inhibitory feedback from amygdala output gate into vmPFC interneuron pool.",
+      "synapse_type": "GABA_A",
+      "w_mean": 0.3,
+      "w_std": 0.03464101615137754
+    },
+    {
+      "citation_tags": [
+        "Kredlow2022"
+      ],
+      "citations_expanded": {
+        "Kredlow2022": "Kredlow MA, Fenster RJ, Laurent ES, Ressler KJ, Phelps EA. Prefrontal cortex, amygdala, and threat processing: implications for posttraumatic stress disorder. Neuropsychopharmacology. 2022;47:247\u2013259. doi:10.1038/s41386-021-01155-7"
+      },
+      "confidence": 0.6,
+      "delay_ms_mean": 1.0,
+      "delay_ms_std": 3.0,
+      "group": "hippocampus_context",
+      "p_conn": 1.0,
+      "plasticity_scale": 1.1,
+      "post": "CA3_E",
+      "pre": "DG_E",
+      "pre_cell_type": "E",
+      "rationale": "Minimal trisynaptic loop (DG\u2192CA3).",
+      "synapse_type": "AMPA_NMDA",
+      "w_mean": 0.9,
+      "w_std": 0.10392304845413262
+    },
+    {
+      "citation_tags": [
+        "Gold2014"
+      ],
+      "citations_expanded": {
+        "Gold2014": "Gold AL, Morey RA, McCarthy G. Amygdala\u2013Prefrontal Cortex Functional Connectivity During Threat-Induced Anxiety and Goal Distraction. Biological Psychiatry. 2015;77(4):394\u2013403. doi:10.1016/j.biopsych.2014.03.030"
+      },
+      "confidence": 0.55,
+      "delay_ms_mean": 1.1360530986911765,
+      "delay_ms_std": 4.007589055766665,
+      "group": "pfc_acc_regulation",
+      "p_conn": 1.0,
+      "plasticity_scale": 1.0,
+      "post": "OFC_E",
+      "pre": "DLPFC_E",
+      "pre_cell_type": "E",
+      "rationale": "DLPFC\u2192OFC coupling (schematic).",
+      "synapse_type": "AMPA_NMDA",
+      "w_mean": 0.7,
+      "w_std": 0.08082903768654759
+    },
+    {
+      "citation_tags": [
+        "Gold2014"
+      ],
+      "citations_expanded": {
+        "Gold2014": "Gold AL, Morey RA, McCarthy G. Amygdala\u2013Prefrontal Cortex Functional Connectivity During Threat-Induced Anxiety and Goal Distraction. Biological Psychiatry. 2015;77(4):394\u2013403. doi:10.1016/j.biopsych.2014.03.030"
+      },
+      "confidence": 0.55,
+      "delay_ms_mean": 1.0002692367907233,
+      "delay_ms_std": 3.000001136641633,
+      "group": "pfc_acc_regulation",
+      "p_conn": 1.0,
+      "plasticity_scale": 0.95,
+      "post": "dACC_E",
+      "pre": "DLPFC_E",
+      "pre_cell_type": "E",
+      "rationale": "DLPFC\u2192dACC coupling (schematic).",
+      "synapse_type": "AMPA_NMDA",
+      "w_mean": 0.6,
+      "w_std": 0.06928203230275508
+    },
+    {
+      "citation_tags": [
+        "Gold2014"
+      ],
+      "citations_expanded": {
+        "Gold2014": "Gold AL, Morey RA, McCarthy G. Amygdala\u2013Prefrontal Cortex Functional Connectivity During Threat-Induced Anxiety and Goal Distraction. Biological Psychiatry. 2015;77(4):394\u2013403. doi:10.1016/j.biopsych.2014.03.030"
+      },
+      "confidence": 0.55,
+      "delay_ms_mean": 1.0039004007684051,
+      "delay_ms_std": 4.000044412136176,
+      "group": "pfc_acc_regulation",
+      "p_conn": 1.0,
+      "plasticity_scale": 1.0,
+      "post": "mPFC_E",
+      "pre": "DLPFC_E",
+      "pre_cell_type": "E",
+      "rationale": "DLPFC\u2192mPFC coupling (schematic).",
+      "synapse_type": "AMPA_NMDA",
+      "w_mean": 0.6,
+      "w_std": 0.06928203230275508
+    },
+    {
+      "citation_tags": [
+        "Gold2014",
+        "Kredlow2022"
+      ],
+      "citations_expanded": {
+        "Gold2014": "Gold AL, Morey RA, McCarthy G. Amygdala\u2013Prefrontal Cortex Functional Connectivity During Threat-Induced Anxiety and Goal Distraction. Biological Psychiatry. 2015;77(4):394\u2013403. doi:10.1016/j.biopsych.2014.03.030",
+        "Kredlow2022": "Kredlow MA, Fenster RJ, Laurent ES, Ressler KJ, Phelps EA. Prefrontal cortex, amygdala, and threat processing: implications for posttraumatic stress disorder. Neuropsychopharmacology. 2022;47:247\u2013259. doi:10.1038/s41386-021-01155-7"
+      },
+      "confidence": 0.7,
+      "delay_ms_mean": 1.0,
+      "delay_ms_std": 5.0,
+      "group": "amygdala_core",
+      "p_conn": 1.0,
+      "plasticity_scale": 1.0,
+      "post": "BLA_E",
+      "pre": "LA_E",
+      "pre_cell_type": "E",
+      "rationale": "Amygdala subnuclei coupling (toy LA\u2192BLA).",
+      "synapse_type": "AMPA_NMDA",
+      "w_mean": 0.8,
+      "w_std": 0.09237604307034011
+    },
+    {
+      "citation_tags": [
+        "Gold2014",
+        "Kredlow2022"
+      ],
+      "citations_expanded": {
+        "Gold2014": "Gold AL, Morey RA, McCarthy G. Amygdala\u2013Prefrontal Cortex Functional Connectivity During Threat-Induced Anxiety and Goal Distraction. Biological Psychiatry. 2015;77(4):394\u2013403. doi:10.1016/j.biopsych.2014.03.030",
+        "Kredlow2022": "Kredlow MA, Fenster RJ, Laurent ES, Ressler KJ, Phelps EA. Prefrontal cortex, amygdala, and threat processing: implications for posttraumatic stress disorder. Neuropsychopharmacology. 2022;47:247\u2013259. doi:10.1038/s41386-021-01155-7"
+      },
+      "confidence": 0.7,
+      "delay_ms_mean": 1.0,
+      "delay_ms_std": 5.0,
+      "group": "amygdala_core",
+      "p_conn": 1.0,
+      "plasticity_scale": 1.0,
+      "post": "CeA_I",
+      "pre": "LA_E",
+      "pre_cell_type": "E",
+      "rationale": "Excitatory drive from LA toward inhibitory amygdala output gate (toy).",
+      "synapse_type": "AMPA_NMDA",
+      "w_mean": 0.7,
+      "w_std": 0.08082903768654759
+    },
+    {
+      "citation_tags": [
+        "Gold2014",
+        "Kredlow2022"
+      ],
+      "citations_expanded": {
+        "Gold2014": "Gold AL, Morey RA, McCarthy G. Amygdala\u2013Prefrontal Cortex Functional Connectivity During Threat-Induced Anxiety and Goal Distraction. Biological Psychiatry. 2015;77(4):394\u2013403. doi:10.1016/j.biopsych.2014.03.030",
+        "Kredlow2022": "Kredlow MA, Fenster RJ, Laurent ES, Ressler KJ, Phelps EA. Prefrontal cortex, amygdala, and threat processing: implications for posttraumatic stress disorder. Neuropsychopharmacology. 2022;47:247\u2013259. doi:10.1038/s41386-021-01155-7"
+      },
+      "confidence": 0.6,
+      "delay_ms_mean": 1.0426945353727473,
+      "delay_ms_std": 3.001988539616874,
+      "group": "pfc_acc_regulation",
+      "p_conn": 1.0,
+      "plasticity_scale": 0.9,
+      "post": "vmPFC_E",
+      "pre": "LA_E",
+      "pre_cell_type": "E",
+      "rationale": "Feedback/association pathway used to couple threat signals into vmPFC appraisal (schematic).",
+      "synapse_type": "AMPA_NMDA",
+      "w_mean": 0.4,
+      "w_std": 0.04618802153517006
+    },
+    {
+      "citation_tags": [
+        "Gold2014"
+      ],
+      "citations_expanded": {
+        "Gold2014": "Gold AL, Morey RA, McCarthy G. Amygdala\u2013Prefrontal Cortex Functional Connectivity During Threat-Induced Anxiety and Goal Distraction. Biological Psychiatry. 2015;77(4):394\u2013403. doi:10.1016/j.biopsych.2014.03.030"
+      },
+      "confidence": 0.55,
+      "delay_ms_mean": 1.0652173955268172,
+      "delay_ms_std": 4.002714838288682,
+      "group": "pfc_acc_regulation",
+      "p_conn": 1.0,
+      "plasticity_scale": 1.0,
+      "post": "BLA_E",
+      "pre": "OFC_E",
+      "pre_cell_type": "E",
+      "rationale": "OFC\u2192amygdala coupling (schematic).",
+      "synapse_type": "AMPA_NMDA",
+      "w_mean": 0.4,
+      "w_std": 0.04618802153517006
+    },
+    {
+      "citation_tags": [
+        "Gold2014"
+      ],
+      "citations_expanded": {
+        "Gold2014": "Gold AL, Morey RA, McCarthy G. Amygdala\u2013Prefrontal Cortex Functional Connectivity During Threat-Induced Anxiety and Goal Distraction. Biological Psychiatry. 2015;77(4):394\u2013403. doi:10.1016/j.biopsych.2014.03.030"
+      },
+      "confidence": 0.55,
+      "delay_ms_mean": 1.0,
+      "delay_ms_std": 3.0,
+      "group": "pfc_acc_regulation",
+      "p_conn": 1.0,
+      "plasticity_scale": 1.0,
+      "post": "vmPFC_E",
+      "pre": "OFC_E",
+      "pre_cell_type": "E",
+      "rationale": "OFC\u2192vmPFC coupling (schematic).",
+      "synapse_type": "AMPA_NMDA",
+      "w_mean": 0.7,
+      "w_std": 0.08082903768654759
+    },
+    {
+      "citation_tags": [
+        "Gold2014"
+      ],
+      "citations_expanded": {
+        "Gold2014": "Gold AL, Morey RA, McCarthy G. Amygdala\u2013Prefrontal Cortex Functional Connectivity During Threat-Induced Anxiety and Goal Distraction. Biological Psychiatry. 2015;77(4):394\u2013403. doi:10.1016/j.biopsych.2014.03.030"
+      },
+      "confidence": 0.55,
+      "delay_ms_mean": 1.105088324286178,
+      "delay_ms_std": 3.0070870871332493,
+      "group": "insula_interoception",
+      "p_conn": 1.0,
+      "plasticity_scale": 1.0,
+      "post": "vmPFC_E",
+      "pre": "PI_E",
+      "pre_cell_type": "E",
+      "rationale": "Posterior insula\u2192vmPFC coupling (schematic).",
+      "synapse_type": "AMPA_NMDA",
+      "w_mean": 0.3,
+      "w_std": 0.03464101615137754
+    },
+    {
+      "citation_tags": [
+        "Kredlow2022"
+      ],
+      "citations_expanded": {
+        "Kredlow2022": "Kredlow MA, Fenster RJ, Laurent ES, Ressler KJ, Phelps EA. Prefrontal cortex, amygdala, and threat processing: implications for posttraumatic stress disorder. Neuropsychopharmacology. 2022;47:247\u2013259. doi:10.1038/s41386-021-01155-7"
+      },
+      "confidence": 0.55,
+      "delay_ms_mean": 1.0,
+      "delay_ms_std": 4.0,
+      "group": "hippocampus_context",
+      "p_conn": 1.0,
+      "plasticity_scale": 1.0,
+      "post": "BLA_E",
+      "pre": "Subiculum_E",
+      "pre_cell_type": "E",
+      "rationale": "Contextual modulation pathway (Subiculum\u2192BLA, schematic).",
+      "synapse_type": "AMPA_NMDA",
+      "w_mean": 0.3,
+      "w_std": 0.03464101615137754
+    },
+    {
+      "citation_tags": [
+        "Kredlow2022"
+      ],
+      "citations_expanded": {
+        "Kredlow2022": "Kredlow MA, Fenster RJ, Laurent ES, Ressler KJ, Phelps EA. Prefrontal cortex, amygdala, and threat processing: implications for posttraumatic stress disorder. Neuropsychopharmacology. 2022;47:247\u2013259. doi:10.1038/s41386-021-01155-7"
+      },
+      "confidence": 0.55,
+      "delay_ms_mean": 1.205155486468703,
+      "delay_ms_std": 3.0173378630538568,
+      "group": "hippocampus_context",
+      "p_conn": 1.0,
+      "plasticity_scale": 0.9,
+      "post": "vmPFC_E",
+      "pre": "Subiculum_E",
+      "pre_cell_type": "E",
+      "rationale": "Contextual modulation pathway (Subiculum\u2192vmPFC, schematic).",
+      "synapse_type": "AMPA_NMDA",
+      "w_mean": 0.5,
+      "w_std": 0.05773502691896257
+    },
+    {
+      "citation_tags": [
+        "Xie2024_BNST"
+      ],
+      "citations_expanded": {
+        "Xie2024_BNST": "Xie M, Xiong Y, Wang H. The regulative role and mechanism of BNST in anxiety disorder. Frontiers in Psychiatry. 2024. doi:10.3389/fpsyt.2024.1437476"
+      },
+      "confidence": 0.6,
+      "delay_ms_mean": 1.0,
+      "delay_ms_std": 3.0,
+      "group": "bnst_sustained",
+      "p_conn": 1.0,
+      "plasticity_scale": 1.0,
+      "post": "CeA_I",
+      "pre": "aBNST_E",
+      "pre_cell_type": "E",
+      "rationale": "BNST influence on amygdala gating (schematic).",
+      "synapse_type": "AMPA_NMDA",
+      "w_mean": 0.4,
+      "w_std": 0.04618802153517006
+    },
+    {
+      "citation_tags": [
+        "Xie2024_BNST"
+      ],
+      "citations_expanded": {
+        "Xie2024_BNST": "Xie M, Xiong Y, Wang H. The regulative role and mechanism of BNST in anxiety disorder. Frontiers in Psychiatry. 2024. doi:10.3389/fpsyt.2024.1437476"
+      },
+      "confidence": 0.6,
+      "delay_ms_mean": 1.011445083233808,
+      "delay_ms_std": 3.0002947030385956,
+      "group": "bnst_sustained",
+      "p_conn": 1.0,
+      "plasticity_scale": 0.95,
+      "post": "vmPFC_E",
+      "pre": "aBNST_E",
+      "pre_cell_type": "E",
+      "rationale": "BNST\u2194vmPFC coupling proxy for sustained threat anticipation.",
+      "synapse_type": "AMPA_NMDA",
+      "w_mean": 0.5,
+      "w_std": 0.05773502691896257
+    },
+    {
+      "citation_tags": [
+        "Gold2014"
+      ],
+      "citations_expanded": {
+        "Gold2014": "Gold AL, Morey RA, McCarthy G. Amygdala\u2013Prefrontal Cortex Functional Connectivity During Threat-Induced Anxiety and Goal Distraction. Biological Psychiatry. 2015;77(4):394\u2013403. doi:10.1016/j.biopsych.2014.03.030"
+      },
+      "confidence": 0.55,
+      "delay_ms_mean": 1.0,
+      "delay_ms_std": 4.0,
+      "group": "pfc_acc_regulation",
+      "p_conn": 1.0,
+      "plasticity_scale": 1.0,
+      "post": "mPFC_E",
+      "pre": "dACC_E",
+      "pre_cell_type": "E",
+      "rationale": "ACC\u2192mPFC coupling (schematic).",
+      "synapse_type": "AMPA_NMDA",
+      "w_mean": 0.4,
+      "w_std": 0.04618802153517006
+    },
+    {
+      "citation_tags": [
+        "Gold2014"
+      ],
+      "citations_expanded": {
+        "Gold2014": "Gold AL, Morey RA, McCarthy G. Amygdala\u2013Prefrontal Cortex Functional Connectivity During Threat-Induced Anxiety and Goal Distraction. Biological Psychiatry. 2015;77(4):394\u2013403. doi:10.1016/j.biopsych.2014.03.030"
+      },
+      "confidence": 0.55,
+      "delay_ms_mean": 1.0,
+      "delay_ms_std": 3.0,
+      "group": "pfc_acc_regulation",
+      "p_conn": 1.0,
+      "plasticity_scale": 1.0,
+      "post": "rACC_E",
+      "pre": "dACC_E",
+      "pre_cell_type": "E",
+      "rationale": "ACC subdivision coupling (schematic).",
+      "synapse_type": "AMPA_NMDA",
+      "w_mean": 0.6,
+      "w_std": 0.06928203230275508
+    },
+    {
+      "citation_tags": [
+        "Gold2014"
+      ],
+      "citations_expanded": {
+        "Gold2014": "Gold AL, Morey RA, McCarthy G. Amygdala\u2013Prefrontal Cortex Functional Connectivity During Threat-Induced Anxiety and Goal Distraction. Biological Psychiatry. 2015;77(4):394\u2013403. doi:10.1016/j.biopsych.2014.03.030"
+      },
+      "confidence": 0.55,
+      "delay_ms_mean": 1.0208909998707822,
+      "delay_ms_std": 3.000711102117963,
+      "group": "pfc_acc_regulation",
+      "p_conn": 1.0,
+      "plasticity_scale": 0.95,
+      "post": "vmPFC_E",
+      "pre": "dACC_E",
+      "pre_cell_type": "E",
+      "rationale": "ACC\u2192vmPFC coupling (schematic).",
+      "synapse_type": "AMPA_NMDA",
+      "w_mean": 0.5,
+      "w_std": 0.05773502691896257
+    },
+    {
+      "citation_tags": [
+        "Gold2014"
+      ],
+      "citations_expanded": {
+        "Gold2014": "Gold AL, Morey RA, McCarthy G. Amygdala\u2013Prefrontal Cortex Functional Connectivity During Threat-Induced Anxiety and Goal Distraction. Biological Psychiatry. 2015;77(4):394\u2013403. doi:10.1016/j.biopsych.2014.03.030"
+      },
+      "confidence": 0.5,
+      "delay_ms_mean": 1.0,
+      "delay_ms_std": 3.0,
+      "group": "pfc_acc_regulation",
+      "p_conn": 1.0,
+      "plasticity_scale": 1.0,
+      "post": "dACC_E",
+      "pre": "dACC_I",
+      "pre_cell_type": "I",
+      "rationale": "Local inhibition in dACC (schematic).",
+      "synapse_type": "GABA_A",
+      "w_mean": 0.4,
+      "w_std": 0.04618802153517006
+    },
+    {
+      "citation_tags": [
+        "Kredlow2022"
+      ],
+      "citations_expanded": {
+        "Kredlow2022": "Kredlow MA, Fenster RJ, Laurent ES, Ressler KJ, Phelps EA. Prefrontal cortex, amygdala, and threat processing: implications for posttraumatic stress disorder. Neuropsychopharmacology. 2022;47:247\u2013259. doi:10.1038/s41386-021-01155-7"
+      },
+      "confidence": 0.55,
+      "delay_ms_mean": 1.0,
+      "delay_ms_std": 3.0,
+      "group": "pag_output",
+      "p_conn": 1.0,
+      "plasticity_scale": 1.0,
+      "post": "lPAG_E",
+      "pre": "dPAG_E",
+      "pre_cell_type": "E",
+      "rationale": "PAG branching (schematic).",
+      "synapse_type": "AMPA_NMDA",
+      "w_mean": 0.6,
+      "w_std": 0.06928203230275508
+    },
+    {
+      "citation_tags": [
+        "Kredlow2022"
+      ],
+      "citations_expanded": {
+        "Kredlow2022": "Kredlow MA, Fenster RJ, Laurent ES, Ressler KJ, Phelps EA. Prefrontal cortex, amygdala, and threat processing: implications for posttraumatic stress disorder. Neuropsychopharmacology. 2022;47:247\u2013259. doi:10.1038/s41386-021-01155-7"
+      },
+      "confidence": 0.55,
+      "delay_ms_mean": 1.0,
+      "delay_ms_std": 3.0,
+      "group": "pag_output",
+      "p_conn": 1.0,
+      "plasticity_scale": 1.0,
+      "post": "vlPAG_E",
+      "pre": "dPAG_E",
+      "pre_cell_type": "E",
+      "rationale": "PAG branching (schematic).",
+      "synapse_type": "AMPA_NMDA",
+      "w_mean": 0.7,
+      "w_std": 0.08082903768654759
+    },
+    {
+      "citation_tags": [
+        "Kredlow2022"
+      ],
+      "citations_expanded": {
+        "Kredlow2022": "Kredlow MA, Fenster RJ, Laurent ES, Ressler KJ, Phelps EA. Prefrontal cortex, amygdala, and threat processing: implications for posttraumatic stress disorder. Neuropsychopharmacology. 2022;47:247\u2013259. doi:10.1038/s41386-021-01155-7"
+      },
+      "confidence": 0.5,
+      "delay_ms_mean": 1.0,
+      "delay_ms_std": 3.0,
+      "group": "pag_output",
+      "p_conn": 1.0,
+      "plasticity_scale": 1.0,
+      "post": "CeA_I",
+      "pre": "lPAG_E",
+      "pre_cell_type": "E",
+      "rationale": "PAG influence on amygdala gating (toy).",
+      "synapse_type": "AMPA_NMDA",
+      "w_mean": 0.5,
+      "w_std": 0.05773502691896257
+    },
+    {
+      "citation_tags": [
+        "Gold2014",
+        "Kredlow2022"
+      ],
+      "citations_expanded": {
+        "Gold2014": "Gold AL, Morey RA, McCarthy G. Amygdala\u2013Prefrontal Cortex Functional Connectivity During Threat-Induced Anxiety and Goal Distraction. Biological Psychiatry. 2015;77(4):394\u2013403. doi:10.1016/j.biopsych.2014.03.030",
+        "Kredlow2022": "Kredlow MA, Fenster RJ, Laurent ES, Ressler KJ, Phelps EA. Prefrontal cortex, amygdala, and threat processing: implications for posttraumatic stress disorder. Neuropsychopharmacology. 2022;47:247\u2013259. doi:10.1038/s41386-021-01155-7"
+      },
+      "confidence": 0.6,
+      "delay_ms_mean": 1.1123246085433165,
+      "delay_ms_std": 4.005836085283736,
+      "group": "pfc_acc_regulation",
+      "p_conn": 1.0,
+      "plasticity_scale": 1.0,
+      "post": "BLA_E",
+      "pre": "mPFC_E",
+      "pre_cell_type": "E",
+      "rationale": "mPFC feedback to amygdala (schematic).",
+      "synapse_type": "AMPA_NMDA",
+      "w_mean": 0.5,
+      "w_std": 0.05773502691896257
+    },
+    {
+      "citation_tags": [
+        "Gold2014",
+        "Kredlow2022"
+      ],
+      "citations_expanded": {
+        "Gold2014": "Gold AL, Morey RA, McCarthy G. Amygdala\u2013Prefrontal Cortex Functional Connectivity During Threat-Induced Anxiety and Goal Distraction. Biological Psychiatry. 2015;77(4):394\u2013403. doi:10.1016/j.biopsych.2014.03.030",
+        "Kredlow2022": "Kredlow MA, Fenster RJ, Laurent ES, Ressler KJ, Phelps EA. Prefrontal cortex, amygdala, and threat processing: implications for posttraumatic stress disorder. Neuropsychopharmacology. 2022;47:247\u2013259. doi:10.1038/s41386-021-01155-7"
+      },
+      "confidence": 0.6,
+      "delay_ms_mean": 1.060716762829479,
+      "delay_ms_std": 4.002453376423981,
+      "group": "pfc_acc_regulation",
+      "p_conn": 1.0,
+      "plasticity_scale": 1.0,
+      "post": "CeA_I",
+      "pre": "mPFC_E",
+      "pre_cell_type": "E",
+      "rationale": "mPFC influence on amygdala output gate (schematic).",
+      "synapse_type": "AMPA_NMDA",
+      "w_mean": 0.6,
+      "w_std": 0.06928203230275508
+    },
+    {
+      "citation_tags": [
+        "Gold2014"
+      ],
+      "citations_expanded": {
+        "Gold2014": "Gold AL, Morey RA, McCarthy G. Amygdala\u2013Prefrontal Cortex Functional Connectivity During Threat-Induced Anxiety and Goal Distraction. Biological Psychiatry. 2015;77(4):394\u2013403. doi:10.1016/j.biopsych.2014.03.030"
+      },
+      "confidence": 0.55,
+      "delay_ms_mean": 1.0,
+      "delay_ms_std": 3.0,
+      "group": "pfc_acc_regulation",
+      "p_conn": 1.0,
+      "plasticity_scale": 1.0,
+      "post": "dACC_E",
+      "pre": "mPFC_E",
+      "pre_cell_type": "E",
+      "rationale": "mPFC\u2013dACC coupling for appraisal/control (schematic).",
+      "synapse_type": "AMPA_NMDA",
+      "w_mean": 0.4,
+      "w_std": 0.04618802153517006
+    },
+    {
+      "citation_tags": [
+        "Gold2014"
+      ],
+      "citations_expanded": {
+        "Gold2014": "Gold AL, Morey RA, McCarthy G. Amygdala\u2013Prefrontal Cortex Functional Connectivity During Threat-Induced Anxiety and Goal Distraction. Biological Psychiatry. 2015;77(4):394\u2013403. doi:10.1016/j.biopsych.2014.03.030"
+      },
+      "confidence": 0.55,
+      "delay_ms_mean": 1.0,
+      "delay_ms_std": 3.0,
+      "group": "pfc_acc_regulation",
+      "p_conn": 1.0,
+      "plasticity_scale": 1.0,
+      "post": "mPFC_E",
+      "pre": "mPFC_I",
+      "pre_cell_type": "I",
+      "rationale": "Local inhibition within mPFC (schematic).",
+      "synapse_type": "GABA_A",
+      "w_mean": 0.4,
+      "w_std": 0.04618802153517006
+    },
+    {
+      "citation_tags": [
+        "Gold2014"
+      ],
+      "citations_expanded": {
+        "Gold2014": "Gold AL, Morey RA, McCarthy G. Amygdala\u2013Prefrontal Cortex Functional Connectivity During Threat-Induced Anxiety and Goal Distraction. Biological Psychiatry. 2015;77(4):394\u2013403. doi:10.1016/j.biopsych.2014.03.030"
+      },
+      "confidence": 0.5,
+      "delay_ms_mean": 1.0,
+      "delay_ms_std": 3.0,
+      "group": "pfc_acc_regulation",
+      "p_conn": 1.0,
+      "plasticity_scale": 1.0,
+      "post": "mPFC_I",
+      "pre": "mPFC_I",
+      "pre_cell_type": "I",
+      "rationale": "Local inhibitory loop (schematic).",
+      "synapse_type": "GABA_A",
+      "w_mean": 0.2,
+      "w_std": 0.02309401076758503
+    },
+    {
+      "citation_tags": [
+        "Xie2024_BNST"
+      ],
+      "citations_expanded": {
+        "Xie2024_BNST": "Xie M, Xiong Y, Wang H. The regulative role and mechanism of BNST in anxiety disorder. Frontiers in Psychiatry. 2024. doi:10.3389/fpsyt.2024.1437476"
+      },
+      "confidence": 0.55,
+      "delay_ms_mean": 1.0,
+      "delay_ms_std": 3.0,
+      "group": "bnst_sustained",
+      "p_conn": 1.0,
+      "plasticity_scale": 1.0,
+      "post": "CeA_I",
+      "pre": "pBNST_E",
+      "pre_cell_type": "E",
+      "rationale": "Posterior BNST influence on amygdala gating (schematic).",
+      "synapse_type": "AMPA_NMDA",
+      "w_mean": 0.3,
+      "w_std": 0.03464101615137754
+    },
+    {
+      "citation_tags": [
+        "Gold2014"
+      ],
+      "citations_expanded": {
+        "Gold2014": "Gold AL, Morey RA, McCarthy G. Amygdala\u2013Prefrontal Cortex Functional Connectivity During Threat-Induced Anxiety and Goal Distraction. Biological Psychiatry. 2015;77(4):394\u2013403. doi:10.1016/j.biopsych.2014.03.030"
+      },
+      "confidence": 0.55,
+      "delay_ms_mean": 1.0039004007684051,
+      "delay_ms_std": 3.000059215925886,
+      "group": "pfc_acc_regulation",
+      "p_conn": 1.0,
+      "plasticity_scale": 1.0,
+      "post": "DLPFC_E",
+      "pre": "rACC_E",
+      "pre_cell_type": "E",
+      "rationale": "rACC\u2192DLPFC coupling (schematic).",
+      "synapse_type": "AMPA_NMDA",
+      "w_mean": 0.5,
+      "w_std": 0.05773502691896257
+    },
+    {
+      "citation_tags": [
+        "Kredlow2022"
+      ],
+      "citations_expanded": {
+        "Kredlow2022": "Kredlow MA, Fenster RJ, Laurent ES, Ressler KJ, Phelps EA. Prefrontal cortex, amygdala, and threat processing: implications for posttraumatic stress disorder. Neuropsychopharmacology. 2022;47:247\u2013259. doi:10.1038/s41386-021-01155-7"
+      },
+      "confidence": 0.5,
+      "delay_ms_mean": 1.0,
+      "delay_ms_std": 3.0,
+      "group": "pag_output",
+      "p_conn": 1.0,
+      "plasticity_scale": 1.0,
+      "post": "CeA_I",
+      "pre": "vlPAG_E",
+      "pre_cell_type": "E",
+      "rationale": "PAG influence on amygdala gating (toy).",
+      "synapse_type": "AMPA_NMDA",
+      "w_mean": 0.5,
+      "w_std": 0.05773502691896257
+    },
+    {
+      "citation_tags": [
+        "Gold2014",
+        "Kredlow2022"
+      ],
+      "citations_expanded": {
+        "Gold2014": "Gold AL, Morey RA, McCarthy G. Amygdala\u2013Prefrontal Cortex Functional Connectivity During Threat-Induced Anxiety and Goal Distraction. Biological Psychiatry. 2015;77(4):394\u2013403. doi:10.1016/j.biopsych.2014.03.030",
+        "Kredlow2022": "Kredlow MA, Fenster RJ, Laurent ES, Ressler KJ, Phelps EA. Prefrontal cortex, amygdala, and threat processing: implications for posttraumatic stress disorder. Neuropsychopharmacology. 2022;47:247\u2013259. doi:10.1038/s41386-021-01155-7"
+      },
+      "confidence": 0.6,
+      "delay_ms_mean": 1.0579846226276384,
+      "delay_ms_std": 4.00229795000018,
+      "group": "pfc_acc_regulation",
+      "p_conn": 1.0,
+      "plasticity_scale": 1.0,
+      "post": "BLA_E",
+      "pre": "vmPFC_E",
+      "pre_cell_type": "E",
+      "rationale": "Top-down modulation pathway proxy (vmPFC\u2192BLA).",
+      "synapse_type": "AMPA_NMDA",
+      "w_mean": 0.6,
+      "w_std": 0.06928203230275508
+    },
+    {
+      "citation_tags": [
+        "Gold2014",
+        "Kredlow2022"
+      ],
+      "citations_expanded": {
+        "Gold2014": "Gold AL, Morey RA, McCarthy G. Amygdala\u2013Prefrontal Cortex Functional Connectivity During Threat-Induced Anxiety and Goal Distraction. Biological Psychiatry. 2015;77(4):394\u2013403. doi:10.1016/j.biopsych.2014.03.030",
+        "Kredlow2022": "Kredlow MA, Fenster RJ, Laurent ES, Ressler KJ, Phelps EA. Prefrontal cortex, amygdala, and threat processing: implications for posttraumatic stress disorder. Neuropsychopharmacology. 2022;47:247\u2013259. doi:10.1038/s41386-021-01155-7"
+      },
+      "confidence": 0.6,
+      "delay_ms_mean": 1.031740627161593,
+      "delay_ms_std": 5.000779599194374,
+      "group": "pfc_acc_regulation",
+      "p_conn": 1.0,
+      "plasticity_scale": 1.05,
+      "post": "CeA_I",
+      "pre": "vmPFC_E",
+      "pre_cell_type": "E",
+      "rationale": "vmPFC influence on amygdala output gating (schematic).",
+      "synapse_type": "AMPA_NMDA",
+      "w_mean": 0.7,
+      "w_std": 0.08082903768654759
+    },
+    {
+      "citation_tags": [
+        "Gold2014",
+        "Kredlow2022"
+      ],
+      "citations_expanded": {
+        "Gold2014": "Gold AL, Morey RA, McCarthy G. Amygdala\u2013Prefrontal Cortex Functional Connectivity During Threat-Induced Anxiety and Goal Distraction. Biological Psychiatry. 2015;77(4):394\u2013403. doi:10.1016/j.biopsych.2014.03.030",
+        "Kredlow2022": "Kredlow MA, Fenster RJ, Laurent ES, Ressler KJ, Phelps EA. Prefrontal cortex, amygdala, and threat processing: implications for posttraumatic stress disorder. Neuropsychopharmacology. 2022;47:247\u2013259. doi:10.1038/s41386-021-01155-7"
+      },
+      "confidence": 0.6,
+      "delay_ms_mean": 1.0426945353727473,
+      "delay_ms_std": 4.001491620882274,
+      "group": "pfc_acc_regulation",
+      "p_conn": 1.0,
+      "plasticity_scale": 1.0,
+      "post": "LA_E",
+      "pre": "vmPFC_E",
+      "pre_cell_type": "E",
+      "rationale": "Top-down modulation pathway proxy (vmPFC\u2192LA).",
+      "synapse_type": "AMPA_NMDA",
+      "w_mean": 0.5,
+      "w_std": 0.05773502691896257
+    },
+    {
+      "citation_tags": [
+        "Xie2024_BNST"
+      ],
+      "citations_expanded": {
+        "Xie2024_BNST": "Xie M, Xiong Y, Wang H. The regulative role and mechanism of BNST in anxiety disorder. Frontiers in Psychiatry. 2024. doi:10.3389/fpsyt.2024.1437476"
+      },
+      "confidence": 0.6,
+      "delay_ms_mean": 1.011445083233808,
+      "delay_ms_std": 3.0002947030385956,
+      "group": "bnst_sustained",
+      "p_conn": 1.0,
+      "plasticity_scale": 0.9,
+      "post": "aBNST_E",
+      "pre": "vmPFC_E",
+      "pre_cell_type": "E",
+      "rationale": "vmPFC\u2194BNST coupling proxy for sustained threat anticipation.",
+      "synapse_type": "AMPA_NMDA",
+      "w_mean": 0.5,
+      "w_std": 0.05773502691896257
+    },
+    {
+      "citation_tags": [
+        "Gold2014"
+      ],
+      "citations_expanded": {
+        "Gold2014": "Gold AL, Morey RA, McCarthy G. Amygdala\u2013Prefrontal Cortex Functional Connectivity During Threat-Induced Anxiety and Goal Distraction. Biological Psychiatry. 2015;77(4):394\u2013403. doi:10.1016/j.biopsych.2014.03.030"
+      },
+      "confidence": 0.55,
+      "delay_ms_mean": 1.0,
+      "delay_ms_std": 3.0,
+      "group": "pfc_acc_regulation",
+      "p_conn": 1.0,
+      "plasticity_scale": 1.0,
+      "post": "vmPFC_I",
+      "pre": "vmPFC_E",
+      "pre_cell_type": "E",
+      "rationale": "Local inhibitory recruitment within vmPFC (schematic).",
+      "synapse_type": "AMPA_NMDA",
+      "w_mean": 0.3,
+      "w_std": 0.03464101615137754
+    },
+    {
+      "citation_tags": [
+        "Gold2014"
+      ],
+      "citations_expanded": {
+        "Gold2014": "Gold AL, Morey RA, McCarthy G. Amygdala\u2013Prefrontal Cortex Functional Connectivity During Threat-Induced Anxiety and Goal Distraction. Biological Psychiatry. 2015;77(4):394\u2013403. doi:10.1016/j.biopsych.2014.03.030"
+      },
+      "confidence": 0.55,
+      "delay_ms_mean": 1.0,
+      "delay_ms_std": 3.0,
+      "group": "pfc_acc_regulation",
+      "p_conn": 1.0,
+      "plasticity_scale": 1.0,
+      "post": "vmPFC_E",
+      "pre": "vmPFC_I",
+      "pre_cell_type": "I",
+      "rationale": "Local inhibition within vmPFC (schematic).",
+      "synapse_type": "GABA_A",
+      "w_mean": 0.4,
+      "w_std": 0.04618802153517006
+    },
+    {
+      "citation_tags": [
+        "Gold2014"
+      ],
+      "citations_expanded": {
+        "Gold2014": "Gold AL, Morey RA, McCarthy G. Amygdala\u2013Prefrontal Cortex Functional Connectivity During Threat-Induced Anxiety and Goal Distraction. Biological Psychiatry. 2015;77(4):394\u2013403. doi:10.1016/j.biopsych.2014.03.030"
+      },
+      "confidence": 0.5,
+      "delay_ms_mean": 1.0,
+      "delay_ms_std": 3.0,
+      "group": "pfc_acc_regulation",
+      "p_conn": 1.0,
+      "plasticity_scale": 1.0,
+      "post": "vmPFC_I",
+      "pre": "vmPFC_I",
+      "pre_cell_type": "I",
+      "rationale": "Local inhibitory loop (schematic).",
+      "synapse_type": "GABA_A",
+      "w_mean": 0.2,
+      "w_std": 0.02309401076758503
+    }
+  ],
+  "notes": [
+    "Connectome is schematic; provenance and confidence recorded per edge.",
+    "Fitting adjusts weights within bounds to match targets; not a biological inference."
+  ],
+  "schema_version": 1
+}

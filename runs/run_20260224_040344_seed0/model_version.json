@@ -1,0 +1,21 @@
+{
+  "code_commit": "unknown",
+  "package_version": "0.3.0",
+  "params_hash": "3d36575587ac10b911c39e65b3f9040acef6c781c463af8286d6215f1f6cc589",
+  "schema_version": "1.0",
+  "schema_versions": {
+    "anxiety_index_components": "1.0",
+    "anxiety_index_model": "1.0",
+    "anxiety_index_uncertainty": "1.0",
+    "cell_params": "1.0",
+    "model_version": "1.0",
+    "neuromod_model": "1.0",
+    "neuromod_saturation_report": "1.0",
+    "params_resolved": "1.0",
+    "priors_used": "1.0",
+    "science_meta": "1.0",
+    "spatial_sampling": "1.0",
+    "stress_model": "1.0"
+  },
+  "timestamp": "2026-02-24T04:03:46.401064"
+}

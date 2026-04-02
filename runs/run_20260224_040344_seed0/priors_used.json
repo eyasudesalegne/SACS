@@ -1,0 +1,96 @@
+{
+  "overrides": {},
+  "priors": {
+    "connectome.conduction_velocity_mps": {
+      "clipped": false,
+      "max": 200.0,
+      "mean": 50.0,
+      "min": 1.0,
+      "rationale": "Axonal conduction velocity (m/s) for tract-delay derivations.",
+      "sampled": false,
+      "sigma": 0.0,
+      "value": 50.0
+    },
+    "connectome.lambda_dist_mm": {
+      "clipped": false,
+      "max": 100.0,
+      "mean": 30.0,
+      "min": 5.0,
+      "rationale": "Distance decay scale (mm) for long-range connection probability.",
+      "sampled": false,
+      "sigma": 0.0,
+      "value": 30.0
+    },
+    "connectome.p_long_range": {
+      "clipped": false,
+      "max": 1.0,
+      "mean": 0.1,
+      "min": 0.0,
+      "rationale": "Baseline long-range connection probability before distance scaling.",
+      "sampled": false,
+      "sigma": 0.0,
+      "value": 0.1
+    },
+    "noise.amplitude": {
+      "clipped": false,
+      "max": 1.0,
+      "mean": 0.03,
+      "min": 0.0,
+      "rationale": "Legacy injected current noise amplitude (used when bg_mode=current_legacy).",
+      "sampled": false,
+      "sigma": 0.0,
+      "value": 0.03
+    },
+    "noise.rate": {
+      "clipped": false,
+      "max": 10.0,
+      "mean": 0.3,
+      "min": 0.0,
+      "rationale": "Legacy injected current noise rate (used when bg_mode=current_legacy).",
+      "sampled": false,
+      "sigma": 0.0,
+      "value": 0.3
+    },
+    "populations.excitatory_density": {
+      "clipped": false,
+      "max": 100000,
+      "mean": 400,
+      "min": 1,
+      "rationale": "Default excitatory density for toy scaling (neurons per 1000 mm^3).",
+      "sampled": false,
+      "sigma": 0,
+      "value": 400
+    },
+    "populations.inhibitory_density": {
+      "clipped": false,
+      "max": 100000,
+      "mean": 100,
+      "min": 1,
+      "rationale": "Default inhibitory density for toy scaling (neurons per 1000 mm^3).",
+      "sampled": false,
+      "sigma": 0,
+      "value": 100
+    },
+    "populations.region_volume_mm3": {
+      "clipped": false,
+      "max": "1.0e7",
+      "mean": 1000,
+      "min": 1,
+      "rationale": "Toy region volume used with density and neuron_scale.",
+      "sampled": false,
+      "sigma": 0,
+      "value": 1000
+    },
+    "viz.spatial_sigma_k": {
+      "clipped": false,
+      "max": 2.0,
+      "mean": 0.35,
+      "min": 0.01,
+      "rationale": "Scatter scale factor for synthetic neuron point clouds: sigma = k * radius(volume).",
+      "sampled": false,
+      "sigma": 0.0,
+      "value": 0.35
+    }
+  },
+  "schema_version": "1.0"
+}

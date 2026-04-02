@@ -1,0 +1,259 @@
+{
+  "note": "Neuron points are synthetic within-region scatter unless mask/mesh sampling is enabled.",
+  "per_population": {
+    "AI_E": {
+      "geometry_source": {
+        "atlas_file_hash": null,
+        "kind": "centroid_only"
+      },
+      "k": 0.35,
+      "method": "centroid_gaussian",
+      "radius_mm": 6.203504908994,
+      "sigma_mm": 2.1712267181478997,
+      "volume_mm3": 1000.0
+    },
+    "BLA_E": {
+      "geometry_source": {
+        "atlas_file_hash": null,
+        "kind": "centroid_only"
+      },
+      "k": 0.35,
+      "method": "centroid_gaussian",
+      "radius_mm": 6.203504908994,
+      "sigma_mm": 2.1712267181478997,
+      "volume_mm3": 1000.0
+    },
+    "CA1_E": {
+      "geometry_source": {
+        "atlas_file_hash": null,
+        "kind": "centroid_only"
+      },
+      "k": 0.35,
+      "method": "centroid_gaussian",
+      "radius_mm": 6.203504908994,
+      "sigma_mm": 2.1712267181478997,
+      "volume_mm3": 1000.0
+    },
+    "CA3_E": {
+      "geometry_source": {
+        "atlas_file_hash": null,
+        "kind": "centroid_only"
+      },
+      "k": 0.35,
+      "method": "centroid_gaussian",
+      "radius_mm": 6.203504908994,
+      "sigma_mm": 2.1712267181478997,
+      "volume_mm3": 1000.0
+    },
+    "CeA_I": {
+      "geometry_source": {
+        "atlas_file_hash": null,
+        "kind": "centroid_only"
+      },
+      "k": 0.35,
+      "method": "centroid_gaussian",
+      "radius_mm": 6.203504908994,
+      "sigma_mm": 2.1712267181478997,
+      "volume_mm3": 1000.0
+    },
+    "DG_E": {
+      "geometry_source": {
+        "atlas_file_hash": null,
+        "kind": "centroid_only"
+      },
+      "k": 0.35,
+      "method": "centroid_gaussian",
+      "radius_mm": 6.203504908994,
+      "sigma_mm": 2.1712267181478997,
+      "volume_mm3": 1000.0
+    },
+    "DLPFC_E": {
+      "geometry_source": {
+        "atlas_file_hash": null,
+        "kind": "centroid_only"
+      },
+      "k": 0.35,
+      "method": "centroid_gaussian",
+      "radius_mm": 6.203504908994,
+      "sigma_mm": 2.1712267181478997,
+      "volume_mm3": 1000.0
+    },
+    "LA_E": {
+      "geometry_source": {
+        "atlas_file_hash": null,
+        "kind": "centroid_only"
+      },
+      "k": 0.35,
+      "method": "centroid_gaussian",
+      "radius_mm": 6.203504908994,
+      "sigma_mm": 2.1712267181478997,
+      "volume_mm3": 1000.0
+    },
+    "OFC_E": {
+      "geometry_source": {
+        "atlas_file_hash": null,
+        "kind": "centroid_only"
+      },
+      "k": 0.35,
+      "method": "centroid_gaussian",
+      "radius_mm": 6.203504908994,
+      "sigma_mm": 2.1712267181478997,
+      "volume_mm3": 1000.0
+    },
+    "PI_E": {
+      "geometry_source": {
+        "atlas_file_hash": null,
+        "kind": "centroid_only"
+      },
+      "k": 0.35,
+      "method": "centroid_gaussian",
+      "radius_mm": 6.203504908994,
+      "sigma_mm": 2.1712267181478997,
+      "volume_mm3": 1000.0
+    },
+    "Subiculum_E": {
+      "geometry_source": {
+        "atlas_file_hash": null,
+        "kind": "centroid_only"
+      },
+      "k": 0.35,
+      "method": "centroid_gaussian",
+      "radius_mm": 6.203504908994,
+      "sigma_mm": 2.1712267181478997,
+      "volume_mm3": 1000.0
+    },
+    "aBNST_E": {
+      "geometry_source": {
+        "atlas_file_hash": null,
+        "kind": "centroid_only"
+      },
+      "k": 0.35,
+      "method": "centroid_gaussian",
+      "radius_mm": 6.203504908994,
+      "sigma_mm": 2.1712267181478997,
+      "volume_mm3": 1000.0
+    },
+    "dACC_E": {
+      "geometry_source": {
+        "atlas_file_hash": null,
+        "kind": "centroid_only"
+      },
+      "k": 0.35,
+      "method": "centroid_gaussian",
+      "radius_mm": 6.203504908994,
+      "sigma_mm": 2.1712267181478997,
+      "volume_mm3": 1000.0
+    },
+    "dACC_I": {
+      "geometry_source": {
+        "atlas_file_hash": null,
+        "kind": "centroid_only"
+      },
+      "k": 0.35,
+      "method": "centroid_gaussian",
+      "radius_mm": 6.203504908994,
+      "sigma_mm": 2.1712267181478997,
+      "volume_mm3": 1000.0
+    },
+    "dPAG_E": {
+      "geometry_source": {
+        "atlas_file_hash": null,
+        "kind": "centroid_only"
+      },
+      "k": 0.35,
+      "method": "centroid_gaussian",
+      "radius_mm": 6.203504908994,
+      "sigma_mm": 2.1712267181478997,
+      "volume_mm3": 1000.0
+    },
+    "lPAG_E": {
+      "geometry_source": {
+        "atlas_file_hash": null,
+        "kind": "centroid_only"
+      },
+      "k": 0.35,
+      "method": "centroid_gaussian",
+      "radius_mm": 6.203504908994,
+      "sigma_mm": 2.1712267181478997,
+      "volume_mm3": 1000.0
+    },
+    "mPFC_E": {
+      "geometry_source": {
+        "atlas_file_hash": null,
+        "kind": "centroid_only"
+      },
+      "k": 0.35,
+      "method": "centroid_gaussian",
+      "radius_mm": 6.203504908994,
+      "sigma_mm": 2.1712267181478997,
+      "volume_mm3": 1000.0
+    },
+    "mPFC_I": {
+      "geometry_source": {
+        "atlas_file_hash": null,
+        "kind": "centroid_only"
+      },
+      "k": 0.35,
+      "method": "centroid_gaussian",
+      "radius_mm": 6.203504908994,
+      "sigma_mm": 2.1712267181478997,
+      "volume_mm3": 1000.0
+    },
+    "pBNST_E": {
+      "geometry_source": {
+        "atlas_file_hash": null,
+        "kind": "centroid_only"
+      },
+      "k": 0.35,
+      "method": "centroid_gaussian",
+      "radius_mm": 6.203504908994,
+      "sigma_mm": 2.1712267181478997,
+      "volume_mm3": 1000.0
+    },
+    "rACC_E": {
+      "geometry_source": {
+        "atlas_file_hash": null,
+        "kind": "centroid_only"
+      },
+      "k": 0.35,
+      "method": "centroid_gaussian",
+      "radius_mm": 6.203504908994,
+      "sigma_mm": 2.1712267181478997,
+      "volume_mm3": 1000.0
+    },
+    "vlPAG_E": {
+      "geometry_source": {
+        "atlas_file_hash": null,
+        "kind": "centroid_only"
+      },
+      "k": 0.35,
+      "method": "centroid_gaussian",
+      "radius_mm": 6.203504908994,
+      "sigma_mm": 2.1712267181478997,
+      "volume_mm3": 1000.0
+    },
+    "vmPFC_E": {
+      "geometry_source": {
+        "atlas_file_hash": null,
+        "kind": "centroid_only"
+      },
+      "k": 0.35,
+      "method": "centroid_gaussian",
+      "radius_mm": 6.203504908994,
+      "sigma_mm": 2.1712267181478997,
+      "volume_mm3": 1000.0
+    },
+    "vmPFC_I": {
+      "geometry_source": {
+        "atlas_file_hash": null,
+        "kind": "centroid_only"
+      },
+      "k": 0.35,
+      "method": "centroid_gaussian",
+      "radius_mm": 6.203504908994,
+      "sigma_mm": 2.1712267181478997,
+      "volume_mm3": 1000.0
+    }
+  },
+  "schema_version": "1.0"
+}

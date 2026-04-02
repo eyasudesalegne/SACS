@@ -1,0 +1,20 @@
+name: gad-3d
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - numpy>=1.24
+  - pyyaml>=6.0
+  - requests>=2.31
+  - matplotlib>=3.7
+  - pyqt=5.15
+  - vtk>=9.2
+  - pyvista>=0.43
+  - pyvistaqt>=0.11
+  - pyopengl>=3.1
+  - trimesh>=4.0
+  - pytest>=7.4
+  - ruff>=0.5
+  - pip:
+      - openai>=1.0.0
